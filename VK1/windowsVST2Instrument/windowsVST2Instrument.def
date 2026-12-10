@@ -1,0 +1,4 @@
+ LIBRARY "VK-1 Viking Synthesizer"
+ EXPORTS
+ VSTPluginMain
+ main=VSTPluginMain

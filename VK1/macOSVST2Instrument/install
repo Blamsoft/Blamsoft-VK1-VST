@@ -1,0 +1,11 @@
+cd "$(dirname "$0")"
+echo "Current Directory:"
+pwd
+echo ""
+echo "Copying VK-1 Viking Synthesizer.vst to ~/Library/Audio/Plug-Ins/VST/"
+cp -R "./VK-1 Viking Synthesizer.vst" ~/Library/Audio/Plug-Ins/VST/
+echo ""
+echo "Adding a Gatekeeper exception for VK-1 Viking Synthesizer"
+spctl --add ~/Library/Audio/Plug-Ins/VST/VK-1\ Viking\ Synthesizer.vst/Contents/MacOS/VK-1\ Viking\ Synthesizer
+echo ""
+echo "Thank you for choosing Blamsoft"

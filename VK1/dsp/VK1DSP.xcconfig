@@ -1,0 +1,13 @@
+// Shared header search path for hosts that compile VK1/dsp.
+// Set VK1_DSP_ROOT before including this file.
+//
+// macOS VST2 / leftover AUv2 (this monorepo):
+//   VK1_DSP_ROOT = $(SRCROOT)/../dsp
+//
+// 2022 macOS AUv3 (sibling clone of Blamsoft/VK1AUv3 next to Blamsoft/Blamsoft):
+//   VK1_DSP_ROOT = $(SRCROOT)/../Blamsoft/VK1/dsp
+//
+// Do not copy DSP sources into the AUv3 repo.
+
+HEADER_SEARCH_PATHS = $(inherited) $(VK1_DSP_ROOT)
+USER_HEADER_SEARCH_PATHS = $(VK1_DSP_ROOT)

@@ -1,0 +1,1247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="17701" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="17701"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="VSTViewController">
+            <connections>
+                <outlet property="cutoff_knob" destination="6tg-n1-o6J" id="uUF-MO-NBV"/>
+                <outlet property="filter_amount_knob" destination="9Ja-zI-z08" id="Mw4-Eg-3m4"/>
+                <outlet property="filter_attack_knob" destination="O8g-Wu-SdE" id="beL-2A-CbX"/>
+                <outlet property="filter_circuit_popup" destination="e4o-5r-vZI" id="q4W-80-kBj"/>
+                <outlet property="filter_decay_knob" destination="Klf-3x-yU0" id="cLW-Am-lLU"/>
+                <outlet property="filter_release_knob" destination="LRf-np-QWg" id="g0F-wO-knC"/>
+                <outlet property="filter_sustain_knob" destination="WyJ-eg-jLD" id="XQS-dQ-wkP"/>
+                <outlet property="fine_tune_knob" destination="afr-5t-ysH" id="IJB-0F-KOz"/>
+                <outlet property="gate_led_image" destination="2Ek-Wf-McF" id="z0A-cN-B9m"/>
+                <outlet property="gate_popup" destination="7gJ-ET-hjf" id="6UP-jP-pmG"/>
+                <outlet property="glide_rate_knob" destination="ZIf-uf-bHo" id="afO-gz-9db"/>
+                <outlet property="hp_poles_popup" destination="tdU-GO-5Rh" id="BoA-DA-qZt"/>
+                <outlet property="kb_cont_amount_knob" destination="Vv7-yF-NWt" id="Qiv-O0-b0e"/>
+                <outlet property="kb_mode_popup" destination="60M-0e-nXy" id="SLW-jw-Gaf"/>
+                <outlet property="lfo_rate_normal_knob" destination="eyr-BS-ucx" id="j7k-NF-5ox"/>
+                <outlet property="lfo_rate_synced_knob" destination="eyr-BS-ucx" id="W3t-BF-4ax"/>
+                <outlet property="lfo_sync_knob" destination="ljl-jU-aTb" id="say-DR-AR7"/>
+                <outlet property="lp_poles_popup" destination="4Jh-aQ-mgO" id="fHX-4J-gnc"/>
+                <outlet property="master_volume_knob" destination="5hC-e5-zyc" id="aMX-sB-ZWM"/>
+                <outlet property="mod_wheel_knob" destination="jk3-Vy-c0C" id="Liw-cJ-TpV"/>
+                <outlet property="mode_knob" destination="5fU-4s-0wP" id="idV-oA-isy"/>
+                <outlet property="mw_amount_knob" destination="yKd-KG-CLH" id="pgE-L9-XIG"/>
+                <outlet property="mw_destination_knob" destination="GII-DL-lDz" id="jBM-R4-bLK"/>
+                <outlet property="mw_pgm_dest_popup" destination="mIP-Jc-oOz" id="VoD-6x-ECq"/>
+                <outlet property="mw_pgm_shaping_popup" destination="6D1-UF-fMg" id="nCV-uQ-XUc"/>
+                <outlet property="mw_pgm_source_popup" destination="Nfg-8Z-1iR" id="dfL-6b-MzC"/>
+                <outlet property="mw_shaping_knob" destination="gRd-AW-mHe" id="SiC-ou-DPV"/>
+                <outlet property="mw_source_knob" destination="XVB-1m-AEb" id="tDj-zX-7tg"/>
+                <outlet property="noise_circuit_popup" destination="r9A-ax-a5y" id="2Vn-gj-vrW"/>
+                <outlet property="noise_mix_knob" destination="15M-Eq-sA5" id="F40-lw-02x"/>
+                <outlet property="noise_on_knob" destination="jA7-75-weZ" id="TET-UV-I1X"/>
+                <outlet property="on_amount_knob" destination="bXB-3X-N2M" id="xYd-zI-N2r"/>
+                <outlet property="on_destination_knob" destination="nAj-pJ-2dL" id="xY3-Nv-YCX"/>
+                <outlet property="on_pgm_dest_popup" destination="htl-LN-Ksm" id="yE2-Yg-xlc"/>
+                <outlet property="on_pgm_shaping_popup" destination="4QD-Lh-bAb" id="BoP-Rw-0Nc"/>
+                <outlet property="on_pgm_source_popup" destination="CwU-6i-VJZ" id="3XI-nU-Ew4"/>
+                <outlet property="on_shaping_knob" destination="fL4-76-VIt" id="J7a-aS-PqA"/>
+                <outlet property="on_source_knob" destination="FE0-B6-2B4" id="MFg-em-hPB"/>
+                <outlet property="one_two_sync_knob" destination="gpQ-Gf-hK3" id="KNU-kn-6Ii"/>
+                <outlet property="osc1_mix_knob" destination="Ukb-nB-t2J" id="6rJ-vL-3u5"/>
+                <outlet property="osc1_octave_knob" destination="IhR-87-HaI" id="92b-S9-bfn"/>
+                <outlet property="osc1_on_knob" destination="av4-hg-QVL" id="CV1-pv-eJm"/>
+                <outlet property="osc1_wave_knob" destination="fQB-6Q-Y91" id="1VX-BQ-gRI"/>
+                <outlet property="osc2_freq_normal_knob" destination="a7b-R7-C6l" id="GPG-4A-AOE"/>
+                <outlet property="osc2_freq_semitones_knob" destination="a7b-R7-C6l" id="jtn-re-h3a"/>
+                <outlet property="osc2_freq_sensitive_knob" destination="a7b-R7-C6l" id="x2R-QR-VDR"/>
+                <outlet property="osc2_freq_sensitivity_knob" destination="9kA-lH-5mO" id="jPF-6j-lqN"/>
+                <outlet property="osc2_mix_knob" destination="1Xv-eZ-XSa" id="Q9D-AZ-TGq"/>
+                <outlet property="osc2_octave_knob" destination="eZF-PF-9wy" id="SfP-DX-XVl"/>
+                <outlet property="osc2_on_knob" destination="7ZI-Ed-nKN" id="Gcf-mi-Aik"/>
+                <outlet property="osc2_wave_knob" destination="Wm6-oc-Qkz" id="njY-GK-C1u"/>
+                <outlet property="osc3_freq_normal_knob" destination="yVE-eY-nQd" id="gt2-hn-oRf"/>
+                <outlet property="osc3_freq_semitones_knob" destination="yVE-eY-nQd" id="bMR-cc-qF2"/>
+                <outlet property="osc3_freq_sensitive_knob" destination="yVE-eY-nQd" id="tqK-qQ-aRJ"/>
+                <outlet property="osc3_freq_sensitivity_knob" destination="EWQ-kd-TCz" id="IQa-h8-utg"/>
+                <outlet property="osc3_mix_knob" destination="1on-hO-SzA" id="1WT-Iu-COR"/>
+                <outlet property="osc3_octave_knob" destination="IkD-lH-0oA" id="NRM-cz-Usz"/>
+                <outlet property="osc3_on_knob" destination="Ate-XA-P80" id="5oB-L9-JRm"/>
+                <outlet property="osc3_wave_knob" destination="KJ0-V1-Rke" id="6F2-EN-jE5"/>
+                <outlet property="patchDisplay" destination="9ae-qt-ai7" id="xty-gi-Zbf"/>
+                <outlet property="pitch_bend_knob" destination="bdx-SG-mVY" id="Zjy-kM-B8v"/>
+                <outlet property="pitch_range_popup" destination="q4y-4u-JRK" id="xZe-bl-mab"/>
+                <outlet property="release_on_knob" destination="Dty-cw-yY5" id="AyI-7A-04K"/>
+                <outlet property="resonance_knob" destination="HIj-Lh-uoX" id="K1H-pz-0AV"/>
+                <outlet property="spacing_knob" destination="R2n-7k-WiH" id="HpT-Lx-QmE"/>
+                <outlet property="three_frequency_knob" destination="Qwt-k0-PoJ" id="t1i-Sj-HOA"/>
+                <outlet property="three_kb_control_knob" destination="wCc-tV-JK5" id="3ta-aV-86T"/>
+                <outlet property="three_one_fm_knob" destination="WpZ-i3-3hB" id="XxR-1V-0pU"/>
+                <outlet property="view" destination="c22-O7-iKe" id="mty-xm-iba"/>
+                <outlet property="volume_attack_knob" destination="d7x-rr-I5t" id="wxN-mp-Bpl"/>
+                <outlet property="volume_decay_knob" destination="Zhd-iU-0ne" id="b2L-Il-aI2"/>
+                <outlet property="volume_release_knob" destination="Vna-xj-gdb" id="idY-bR-d0v"/>
+                <outlet property="volume_sustain_knob" destination="R62-n1-j0V" id="Ffn-EX-jRK"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <customView autoresizesSubviews="NO" id="c22-O7-iKe" customClass="MainView" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="1024" height="564"/>
+            <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+            <subviews>
+                <imageView autoresizesSubviews="NO" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Af6-so-8Nx">
+                    <rect key="frame" x="0.0" y="0.0" width="1024" height="564"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="panel" id="lJN-6f-UwI"/>
+                </imageView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ljl-jU-aTb" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="52" y="266" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="lfo_sync-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="4"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="4"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="lfo_sync_changed:" target="-2" id="APZ-ae-OQJ"/>
+                    </connections>
+                </customView>
+                <imageView hidden="YES" autoresizesSubviews="NO" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2Ek-Wf-McF">
+                    <rect key="frame" x="642" y="537" width="24" height="24"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="led_on" id="ExC-LC-3Bn"/>
+                </imageView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bdx-SG-mVY" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="94" y="465" width="40" height="75"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="wheel_pitch-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.0070000000000000001"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="releaseToCenter" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="pitch_bend_changed:" target="-2" id="XAL-x2-cHb"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="XVB-1m-AEb" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="150" y="350" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_mw_sour-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="5"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="5"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="mw_source_changed:" target="-2" id="7W3-R8-cXr"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="GII-DL-lDz" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="151" y="266" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_mw_dest-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="mw_destination_changed:" target="-2" id="eqO-47-sec"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gRd-AW-mHe" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="151" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_mw_shap-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="4"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="4"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="mw_shaping_changed:" target="-2" id="j3N-I0-xJI"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="yKd-KG-CLH" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="148" y="97" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_mw_amount-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="mw_amount_changed:" target="-2" id="sNq-2Q-ElU"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="FE0-B6-2B4" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="258" y="351" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_on_sour-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="5"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="5"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="on_source_changed:" target="-2" id="JQz-46-R2t"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="nAj-pJ-2dL" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="259" y="266" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_on_dest-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="on_destination_changed:" target="-2" id="F5k-D7-7hp"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fL4-76-VIt" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="257" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_on_shap-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="4"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="4"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="on_shaping_changed:" target="-2" id="brg-Uy-hip"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bXB-3X-N2M" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="256" y="96" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="modbus_on_amount-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="on_amount_changed:" target="-2" id="62Z-dn-GPl"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="IhR-87-HaI" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="352" y="267" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc1_oct-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc1_octave_changed:" target="-2" id="PaY-Gl-XJQ"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="eZF-PF-9wy" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="438" y="267" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc2_oct-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc2_octave_changed:" target="-2" id="WV4-Dz-qbk"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="IkD-lH-0oA" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="524" y="266" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc3_oct-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc3_octave_changed:" target="-2" id="cDg-Ia-pJA"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="a7b-R7-C6l" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="436" y="350" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc2_freq-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="15"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="zeroSnap" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc2_freq_sensitivity_switched_value_changed:" target="-2" id="aoB-w0-Evv"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="yVE-eY-nQd" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="522" y="350" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc3_freq-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC2 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="15"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="zeroSnap" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc3_freq_sensitivity_switched_value_changed:" target="-2" id="VNc-TM-gma"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fQB-6Q-Y91" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="349" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc1_wave-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc1_wave_changed:" target="-2" id="0YV-zj-QB8"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Wm6-oc-Qkz" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="436" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc2_wave-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc2_wave_changed:" target="-2" id="zCQ-Jo-O3W"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="KJ0-V1-Rke" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="522" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="osc3_wave-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc3_wave_changed:" target="-2" id="o4y-Nd-HO5"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ukb-nB-t2J" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="608" y="355" width="70" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="mixer_osc1-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc1_mix_changed:" target="-2" id="MEd-vg-e8k"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1Xv-eZ-XSa" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="608" y="270" width="70" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="mixer_osc2-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc2_mix_changed:" target="-2" id="QTN-Gh-hkY"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1on-hO-SzA" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="608" y="186" width="70" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="mixer_osc3-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc3_mix_changed:" target="-2" id="Fqb-tl-6Dh"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ate-XA-P80" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="679" y="187" width="35" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="mix_osc3_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc3_on_changed:" target="-2" id="hza-8U-mLf"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="15M-Eq-sA5" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="608" y="102" width="70" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="noise-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="noise_mix_changed:" target="-2" id="vEi-Qe-a3W"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6tg-n1-o6J" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="721" y="435" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="filter_cutoff-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="Cutoff"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="cutoff_changed:" target="-2" id="OXr-QV-oFL"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="R2n-7k-WiH" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="721" y="351" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="filter_spacing-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="zeroSnap" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="spacing_changed:" target="-2" id="SIE-vW-CiZ"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="HIj-Lh-uoX" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="721" y="266" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="filter_resonance-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="resonance_changed:" target="-2" id="q5j-Gj-TPH"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Vv7-yF-NWt" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="721" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="filter_kba-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="kb_cont_amount_changed:" target="-2" id="LhQ-eW-DHH"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="O8g-Wu-SdE" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="805" y="435" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_filt_a-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="filter_attack_changed:" target="-2" id="STh-yA-pjc"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Klf-3x-yU0" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="805" y="351" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_filt_d-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="filter_decay_changed:" target="-2" id="SCo-O2-oP4"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="WyJ-eg-jLD" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="805" y="265" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_filt_s-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="filter_sustain_changed:" target="-2" id="Yrf-5I-OOz"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="LRf-np-QWg" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="804" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_filt_r-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="filter_release_changed:" target="-2" id="X8Q-XQ-BEH"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9Ja-zI-z08" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="806" y="97" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_filt_amo-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="zeroSnap" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="filter_amount_changed:" target="-2" id="Y8B-b5-JML"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="d7x-rr-I5t" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="887" y="435" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_vol_a-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="volume_attack_changed:" target="-2" id="dvf-hz-TUp"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Zhd-iU-0ne" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="888" y="351" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_vol_d-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="volume_decay_changed:" target="-2" id="xk2-iQ-aWy"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="R62-n1-j0V" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="888" y="266" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_vol_s-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="volume_sustain_changed:" target="-2" id="HAX-h1-56K"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Vna-xj-gdb" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="887" y="179" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="env_vol_r-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="volume_release_changed:" target="-2" id="lsY-uu-a7D"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5hC-e5-zyc" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="888" y="96" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="volume-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="Cutoff"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="master_volume_changed:" target="-2" id="dk4-bT-Gb9"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gpQ-Gf-hK3" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="353" y="116" width="50" height="50"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="12sync-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="one_two_sync_changed:" target="-2" id="6mz-yf-CR4"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="wCc-tV-JK5" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="484" y="116" width="50" height="50"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="3kbcont-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="three_kb_control_changed:" target="-2" id="Mrb-Pi-9bC"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Qwt-k0-PoJ" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="548" y="116" width="50" height="50"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="3freq-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="three_frequency_changed:" target="-2" id="BG8-Q9-lW2"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="av4-hg-QVL" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="679" y="355" width="35" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="mix_osc1_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc1_on_changed:" target="-2" id="F2A-bM-dQn"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7ZI-Ed-nKN" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="679" y="270" width="35" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="mix_osc2_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc2_on_changed:" target="-2" id="dQn-az-cgb"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jA7-75-weZ" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="679" y="103" width="35" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="mix_noise_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="noise_on_changed:" target="-2" id="oov-4X-EFP"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9kA-lH-5mO" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="659" y="-1" width="50" height="50"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="prog_os2_mode_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="3"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="3"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc2_freq_sensitivity_changed:" target="-2" id="g23-tc-H8e"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="EWQ-kd-TCz" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="772" y="-1" width="50" height="50"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="prog_os3_mode_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="3"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="3"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="osc3_freq_sensitivity_changed:" target="-2" id="dLi-vH-upf"/>
+                    </connections>
+                </customView>
+                <button autoresizesSubviews="NO" focusRingType="none" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bQC-Of-oPW">
+                    <rect key="frame" x="589" y="505" width="33" height="32"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="square" bezelStyle="shadowlessSquare" image="browse_normal" imagePosition="only" alignment="center" focusRingType="none" imageScaling="proportionallyUpOrDown" inset="2" id="416-C5-bLV">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="patchBrowseButtonClicked:" target="-2" id="Lm3-Ck-zWX"/>
+                    </connections>
+                </button>
+                <button autoresizesSubviews="NO" focusRingType="none" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4kA-RU-bDq">
+                    <rect key="frame" x="556" y="504" width="33" height="18"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <buttonCell key="cell" type="square" bezelStyle="shadowlessSquare" image="arrow_down_normal" imagePosition="only" alignment="center" focusRingType="none" imageScaling="proportionallyUpOrDown" inset="2" id="5mr-Ht-KMQ">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                        <string key="keyEquivalent"></string>
+                    </buttonCell>
+                    <connections>
+                        <action selector="patchDownArrowButtonClicked:" target="-2" id="fa5-6p-odM"/>
+                    </connections>
+                </button>
+                <button autoresizesSubviews="NO" focusRingType="none" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iXN-7j-KVQ">
+                    <rect key="frame" x="622" y="505" width="33" height="32"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="square" bezelStyle="shadowlessSquare" image="save_normal" imagePosition="only" alignment="center" focusRingType="none" imageScaling="proportionallyUpOrDown" inset="2" id="4Sl-Ob-Xsw">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="patchSaveButtonClicked:" target="-2" id="N1d-XL-q9y"/>
+                    </connections>
+                </button>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZIf-uf-bHo" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="52" y="98" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="gliderate-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="glide_rate_changed:" target="-2" id="SCa-uQ-mQN"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="eyr-BS-ucx" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="51" y="351" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="lfo_rate-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="20"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="lfo_sync_switched_value_changed:" target="-2" id="ELq-0Z-BuK"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="afr-5t-ysH" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="52" y="180" width="80" height="80"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="finetune-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="zeroSnap" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="fine_tune_changed:" target="-2" id="3vj-3t-QEV"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="WpZ-i3-3hB" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="418" y="116" width="50" height="50"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="31fm-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="three_one_fm_changed:" target="-2" id="l3W-u1-U4T"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Dty-cw-yY5" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="887" y="1" width="50" height="50"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="prog_rel_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="release_on_changed:" target="-2" id="v2v-SL-Fyf"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5fU-4s-0wP" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="744" y="101" width="35" height="70"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="filter_mode_swi-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="YES"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.02"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numSteps">
+                            <integer key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="mode_changed:" target="-2" id="HPG-Ml-h9b"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jk3-Vy-c0C" customClass="Knob" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="147" y="465" width="40" height="75"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="image" keyPath="knobImage" value="wheel_mod-filmstrip"/>
+                        <userDefinedRuntimeAttribute type="string" keyPath="UIName" value="OSC1 Frequency"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="numFrames">
+                            <integer key="value" value="66"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="stepped" value="NO"/>
+                        <userDefinedRuntimeAttribute type="number" keyPath="knobSensitivity">
+                            <real key="value" value="0.0070000000000000001"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="inverted" value="NO"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="mod_wheel_changed:" target="-2" id="cOa-b8-KbV"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Nfg-8Z-1iR" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="182" y="58" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="mw_pgm_source_changed:" target="-2" id="WqY-7n-vKb"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="q4y-4u-JRK" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="278" y="511" width="36" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="xOriginOffset">
+                            <real key="value" value="-1"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="pitch_range_changed:" target="-2" id="Da5-lH-Lgw"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="mIP-Jc-oOz" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="182" y="34" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="mw_pgm_dest_changed:" target="-2" id="68c-xg-Sx7"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6D1-UF-fMg" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="182" y="11" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="mw_pgm_shaping_changed:" target="-2" id="mZO-xF-xVg"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="CwU-6i-VJZ" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="308" y="58" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="on_pgm_source_changed:" target="-2" id="U6K-ws-pqc"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="htl-LN-Ksm" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="308" y="34" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="on_pgm_dest_changed:" target="-2" id="HLy-Na-tSq"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4QD-Lh-bAb" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="308" y="11" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="on_pgm_shaping_changed:" target="-2" id="ZYo-kS-NjQ"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4Jh-aQ-mgO" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="433" y="58" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="lp_poles_changed:" target="-2" id="CBQ-oe-jLr"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="tdU-GO-5Rh" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="433" y="34" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="hp_poles_changed:" target="-2" id="hG5-rf-RqR"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="e4o-5r-vZI" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="433" y="11" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="filter_circuit_changed:" target="-2" id="ldc-ua-rjP"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="r9A-ax-a5y" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="559" y="58" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="noise_circuit_changed:" target="-2" id="XoQ-l3-iNR"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7gJ-ET-hjf" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="559" y="34" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="gate_changed:" target="-2" id="RCH-7C-iKj"/>
+                    </connections>
+                </customView>
+                <customView autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="60M-0e-nXy" customClass="Popup" customModule="VK_1_Viking_Synthesizer" customModuleProvider="target">
+                    <rect key="frame" x="559" y="11" width="72" height="20"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <action selector="kb_mode_changed:" target="-2" id="fGh-HZ-XnB"/>
+                    </connections>
+                </customView>
+                <textField hidden="YES" autoresizesSubviews="NO" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="E0f-29-VuA">
+                    <rect key="frame" x="60" y="20" width="101" height="17"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Tooltip" drawsBackground="YES" id="90u-io-gby">
+                        <font key="font" metaFont="smallSystem"/>
+                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                </textField>
+                <textField autoresizesSubviews="NO" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9ae-qt-ai7">
+                    <rect key="frame" x="349" y="511" width="199" height="17"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" alignment="center" title="Default" id="zSj-aF-JeF">
+                        <font key="font" size="10" name="Monaco"/>
+                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                </textField>
+                <button autoresizesSubviews="NO" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="e4u-zz-8FM" userLabel="Patch Display Overlay Button">
+                    <rect key="frame" x="352" y="510" width="200" height="21"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="square" bezelStyle="shadowlessSquare" imagePosition="only" alignment="center" transparent="YES" imageScaling="proportionallyUpOrDown" inset="2" id="I5g-Xy-Xed">
+                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="patchDisplayOverlayButtonClicked:" target="-2" id="xMK-jO-07f"/>
+                    </connections>
+                </button>
+                <button autoresizesSubviews="NO" focusRingType="none" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="f7A-8N-sp3">
+                    <rect key="frame" x="556" y="522" width="33" height="14"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                    <buttonCell key="cell" type="square" bezelStyle="shadowlessSquare" image="arrow_up_normal" imagePosition="only" alignment="center" focusRingType="none" imageScaling="proportionallyUpOrDown" inset="2" id="0mL-yd-Cnf">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                        <string key="keyEquivalent"></string>
+                    </buttonCell>
+                    <connections>
+                        <action selector="patchUpArrowButtonClicked:" target="-2" id="GzY-II-53D"/>
+                    </connections>
+                </button>
+            </subviews>
+            <connections>
+                <outlet property="myTooltip" destination="E0f-29-VuA" id="svY-dz-lRu"/>
+            </connections>
+            <point key="canvasLocation" x="39" y="197"/>
+        </customView>
+    </objects>
+    <resources>
+        <image name="12sync-filmstrip" width="49.5" height="100"/>
+        <image name="31fm-filmstrip" width="50" height="100"/>
+        <image name="3freq-filmstrip" width="50" height="100"/>
+        <image name="3kbcont-filmstrip" width="50" height="100"/>
+        <image name="arrow_down_normal" width="32.5" height="18"/>
+        <image name="arrow_up_normal" width="32.5" height="14"/>
+        <image name="browse_normal" width="32.5" height="32"/>
+        <image name="env_filt_a-filmstrip" width="80" height="5280"/>
+        <image name="env_filt_amo-filmstrip" width="80" height="5280"/>
+        <image name="env_filt_d-filmstrip" width="80" height="5280"/>
+        <image name="env_filt_r-filmstrip" width="80" height="5280"/>
+        <image name="env_filt_s-filmstrip" width="80" height="5280"/>
+        <image name="env_vol_a-filmstrip" width="80" height="5280"/>
+        <image name="env_vol_d-filmstrip" width="80" height="5280"/>
+        <image name="env_vol_r-filmstrip" width="80" height="5280"/>
+        <image name="env_vol_s-filmstrip" width="80" height="5280"/>
+        <image name="filter_cutoff-filmstrip" width="80" height="5280"/>
+        <image name="filter_kba-filmstrip" width="80" height="5280"/>
+        <image name="filter_mode_swi-filmstrip" width="35" height="140"/>
+        <image name="filter_resonance-filmstrip" width="80" height="5280"/>
+        <image name="filter_spacing-filmstrip" width="80" height="5280"/>
+        <image name="finetune-filmstrip" width="80" height="5280"/>
+        <image name="gliderate-filmstrip" width="80" height="5247"/>
+        <image name="led_on" width="24" height="24"/>
+        <image name="lfo_rate-filmstrip" width="80" height="5280"/>
+        <image name="lfo_sync-filmstrip" width="80" height="320"/>
+        <image name="mix_noise_swi-filmstrip" width="35" height="139"/>
+        <image name="mix_osc1_swi-filmstrip" width="35" height="139"/>
+        <image name="mix_osc2_swi-filmstrip" width="35" height="139"/>
+        <image name="mix_osc3_swi-filmstrip" width="35" height="139"/>
+        <image name="mixer_osc1-filmstrip" width="70" height="4587"/>
+        <image name="mixer_osc2-filmstrip" width="70" height="4587"/>
+        <image name="mixer_osc3-filmstrip" width="70" height="4587"/>
+        <image name="modbus_mw_amount-filmstrip" width="80" height="5280"/>
+        <image name="modbus_mw_dest-filmstrip" width="80" height="480"/>
+        <image name="modbus_mw_shap-filmstrip" width="80" height="320"/>
+        <image name="modbus_mw_sour-filmstrip" width="80" height="400"/>
+        <image name="modbus_on_amount-filmstrip" width="80" height="5280"/>
+        <image name="modbus_on_dest-filmstrip" width="80" height="480"/>
+        <image name="modbus_on_shap-filmstrip" width="80" height="320"/>
+        <image name="modbus_on_sour-filmstrip" width="80" height="400"/>
+        <image name="noise-filmstrip" width="70" height="4587"/>
+        <image name="osc1_oct-filmstrip" width="80" height="480"/>
+        <image name="osc1_wave-filmstrip" width="80" height="5280"/>
+        <image name="osc2_freq-filmstrip" width="80" height="5280"/>
+        <image name="osc2_oct-filmstrip" width="80" height="480"/>
+        <image name="osc2_wave-filmstrip" width="80" height="5280"/>
+        <image name="osc3_freq-filmstrip" width="80" height="5280"/>
+        <image name="osc3_oct-filmstrip" width="80" height="480"/>
+        <image name="osc3_wave-filmstrip" width="80" height="5280"/>
+        <image name="panel" width="1024" height="564"/>
+        <image name="prog_os2_mode_swi-filmstrip" width="49" height="150"/>
+        <image name="prog_os3_mode_swi-filmstrip" width="49" height="150"/>
+        <image name="prog_rel_swi-filmstrip" width="49" height="100"/>
+        <image name="save_normal" width="32.5" height="32"/>
+        <image name="volume-filmstrip" width="80" height="5280"/>
+        <image name="wheel_mod-filmstrip" width="40" height="4950"/>
+        <image name="wheel_pitch-filmstrip" width="40" height="4950"/>
+    </resources>
+</document>

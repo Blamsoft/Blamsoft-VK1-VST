@@ -1,0 +1,688 @@
+// %GENERATE%
+#define _12SYNC_X 353
+#define _12SYNC_Y 397
+#define _12SYNC_W 49
+#define _12SYNC_H 50
+#define _31FM_X 418
+#define _31FM_Y 397
+#define _31FM_W 50
+#define _31FM_H 50
+#define _3FREQ_X 548
+#define _3FREQ_Y 397
+#define _3FREQ_W 50
+#define _3FREQ_H 50
+#define _3KBCONT_X 484
+#define _3KBCONT_Y 397
+#define _3KBCONT_W 50
+#define _3KBCONT_H 50
+#define BROWSE_X 557
+#define BROWSE_Y 27
+#define BROWSE_W 32
+#define BROWSE_H 32
+#define FILT_CUTOFF_X 721
+#define FILT_CUTOFF_Y 48
+#define FILT_CUTOFF_W 80
+#define FILT_CUTOFF_H 80
+#define FILT_ENV_A_X 805
+#define FILT_ENV_A_Y 48
+#define FILT_ENV_A_W 80
+#define FILT_ENV_A_H 80
+#define FILT_ENV_AM_X 805
+#define FILT_ENV_AM_Y 387
+#define FILT_ENV_AM_W 80
+#define FILT_ENV_AM_H 80
+#define FILT_ENV_D_X 805
+#define FILT_ENV_D_Y 133
+#define FILT_ENV_D_W 80
+#define FILT_ENV_D_H 80
+#define FILT_ENV_R_X 805
+#define FILT_ENV_R_Y 304
+#define FILT_ENV_R_W 80
+#define FILT_ENV_R_H 80
+#define FILT_ENV_S_X 805
+#define FILT_ENV_S_Y 218
+#define FILT_ENV_S_W 80
+#define FILT_ENV_S_H 80
+#define FILT_KB_AM_X 721
+#define FILT_KB_AM_Y 304
+#define FILT_KB_AM_W 80
+#define FILT_KB_AM_H 80
+#define FILT_MODE_X 744
+#define FILT_MODE_Y 399
+#define FILT_MODE_W 35
+#define FILT_MODE_H 70
+#define FILT_RES_X 721
+#define FILT_RES_Y 218
+#define FILT_RES_W 80
+#define FILT_RES_H 80
+#define FILT_SPACING_X 721
+#define FILT_SPACING_Y 133
+#define FILT_SPACING_W 80
+#define FILT_SPACING_H 80
+#define FINETUNE_X 51
+#define FINETUNE_Y 304
+#define FINETUNE_W 80
+#define FINETUNE_H 80
+#define GLIDE_RATE_X 51
+#define GLIDE_RATE_Y 387
+#define GLIDE_RATE_W 80
+#define GLIDE_RATE_H 80
+#define LFO_RATE_X 51
+#define LFO_RATE_Y 133
+#define LFO_RATE_W 80
+#define LFO_RATE_H 80
+#define LFO_SYNC_X 51
+#define LFO_SYNC_Y 218
+#define LFO_SYNC_W 80
+#define LFO_SYNC_H 80
+#define MIX_NOI_SWI_X 679
+#define MIX_NOI_SWI_Y 391
+#define MIX_NOI_SWI_W 35
+#define MIX_NOI_SWI_H 69
+#define MIX_OSC1_SWI_X 679
+#define MIX_OSC1_SWI_Y 140
+#define MIX_OSC1_SWI_W 35
+#define MIX_OSC1_SWI_H 69
+#define MIX_OSC2_SWI_X 679
+#define MIX_OSC2_SWI_Y 224
+#define MIX_OSC2_SWI_W 35
+#define MIX_OSC2_SWI_H 69
+#define MIX_OSC3_SWI_X 679
+#define MIX_OSC3_SWI_Y 307
+#define MIX_OSC3_SWI_W 35
+#define MIX_OSC3_SWI_H 69
+#define MIXER_NOISE_X 609
+#define MIXER_NOISE_Y 392
+#define MIXER_NOISE_W 70
+#define MIXER_NOISE_H 69
+#define MIXER_OSC1_X 609
+#define MIXER_OSC1_Y 140
+#define MIXER_OSC1_W 70
+#define MIXER_OSC1_H 69
+#define MIXER_OSC2_X 609
+#define MIXER_OSC2_Y 224
+#define MIXER_OSC2_W 70
+#define MIXER_OSC2_H 69
+#define MIXER_OSC3_X 609
+#define MIXER_OSC3_Y 307
+#define MIXER_OSC3_W 70
+#define MIXER_OSC3_H 69
+#define MODBUS_MW_AMOU_X 149
+#define MODBUS_MW_AMOU_Y 387
+#define MODBUS_MW_AMOU_W 80
+#define MODBUS_MW_AMOU_H 80
+#define MODBUS_MW_DEST_X 149
+#define MODBUS_MW_DEST_Y 218
+#define MODBUS_MW_DEST_W 80
+#define MODBUS_MW_DEST_H 80
+#define MODBUS_MW_SHAP_X 149
+#define MODBUS_MW_SHAP_Y 304
+#define MODBUS_MW_SHAP_W 80
+#define MODBUS_MW_SHAP_H 80
+#define MODBUS_MW_SOUR_X 149
+#define MODBUS_MW_SOUR_Y 133
+#define MODBUS_MW_SOUR_W 80
+#define MODBUS_MW_SOUR_H 80
+#define MODBUS_ON_AMOU_X 256
+#define MODBUS_ON_AMOU_Y 387
+#define MODBUS_ON_AMOU_W 80
+#define MODBUS_ON_AMOU_H 80
+#define MODBUS_ON_DEST_X 256
+#define MODBUS_ON_DEST_Y 218
+#define MODBUS_ON_DEST_W 80
+#define MODBUS_ON_DEST_H 80
+#define MODBUS_ON_SHAP_X 256
+#define MODBUS_ON_SHAP_Y 304
+#define MODBUS_ON_SHAP_W 80
+#define MODBUS_ON_SHAP_H 80
+#define MODBUS_ON_SOUR_X 257
+#define MODBUS_ON_SOUR_Y 133
+#define MODBUS_ON_SOUR_W 80
+#define MODBUS_ON_SOUR_H 80
+#define OSC1_OCT_X 350
+#define OSC1_OCT_Y 218
+#define OSC1_OCT_W 80
+#define OSC1_OCT_H 80
+#define OSC1_WAVE_X 350
+#define OSC1_WAVE_Y 304
+#define OSC1_WAVE_W 80
+#define OSC1_WAVE_H 80
+#define OSC2_FREQ_X 436
+#define OSC2_FREQ_Y 133
+#define OSC2_FREQ_W 80
+#define OSC2_FREQ_H 80
+#define OSC2_OCT_X 436
+#define OSC2_OCT_Y 218
+#define OSC2_OCT_W 80
+#define OSC2_OCT_H 80
+#define OSC2_WAVE_X 436
+#define OSC2_WAVE_Y 304
+#define OSC2_WAVE_W 80
+#define OSC2_WAVE_H 80
+#define OSC3_FREQ_X 523
+#define OSC3_FREQ_Y 133
+#define OSC3_FREQ_W 80
+#define OSC3_FREQ_H 80
+#define OSC3_OCT_X 523
+#define OSC3_OCT_Y 218
+#define OSC3_OCT_W 80
+#define OSC3_OCT_H 80
+#define OSC3_WAVE_X 523
+#define OSC3_WAVE_Y 304
+#define OSC3_WAVE_W 80
+#define OSC3_WAVE_H 80
+#define PROG_OSC2_X 659
+#define PROG_OSC2_Y 514
+#define PROG_OSC2_W 49
+#define PROG_OSC2_H 50
+#define PROG_OSC3_X 772
+#define PROG_OSC3_Y 514
+#define PROG_OSC3_W 49
+#define PROG_OSC3_H 50
+#define PROG_RELEASE_X 887
+#define PROG_RELEASE_Y 514
+#define PROG_RELEASE_W 49
+#define PROG_RELEASE_H 50
+#define SAVE_X 590
+#define SAVE_Y 27
+#define SAVE_W 32
+#define SAVE_H 32
+#define VOL_ENV_A_X 888
+#define VOL_ENV_A_Y 48
+#define VOL_ENV_A_W 80
+#define VOL_ENV_A_H 80
+#define VOL_ENV_D_X 888
+#define VOL_ENV_D_Y 133
+#define VOL_ENV_D_W 80
+#define VOL_ENV_D_H 80
+#define VOL_ENV_R_X 888
+#define VOL_ENV_R_Y 304
+#define VOL_ENV_R_W 80
+#define VOL_ENV_R_H 80
+#define VOL_ENV_S_X 888
+#define VOL_ENV_S_Y 218
+#define VOL_ENV_S_W 80
+#define VOL_ENV_S_H 80
+#define VOLUME_X 888
+#define VOLUME_Y 387
+#define VOLUME_W 80
+#define VOLUME_H 80
+#define WHEEL_MOD_X 147
+#define WHEEL_MOD_Y 24
+#define WHEEL_MOD_W 40
+#define WHEEL_MOD_H 75
+#define WHEEL_PITCH_X 94
+#define WHEEL_PITCH_Y 24
+#define WHEEL_PITCH_W 40
+#define WHEEL_PITCH_H 75
+// %END_GENERATE%
+
+#define PITCH_BEND_X WHEEL_PITCH_X
+#define PITCH_BEND_Y WHEEL_PITCH_Y
+#define PITCH_BEND_W WHEEL_PITCH_W
+#define PITCH_BEND_H WHEEL_PITCH_H
+#define PITCH_BEND_N 66
+
+#define MOD_WHEEL_X WHEEL_MOD_X
+#define MOD_WHEEL_Y WHEEL_MOD_Y
+#define MOD_WHEEL_W WHEEL_MOD_W
+#define MOD_WHEEL_H WHEEL_MOD_H
+#define MOD_WHEEL_N 66
+
+#define LFO_RATE_NORMAL_X LFO_RATE_X
+#define LFO_RATE_NORMAL_Y LFO_RATE_Y
+#define LFO_RATE_NORMAL_W LFO_RATE_W
+#define LFO_RATE_NORMAL_H LFO_RATE_H
+#define LFO_RATE_NORMAL_N 66
+
+#define LFO_RATE_SYNCED_X LFO_RATE_X
+#define LFO_RATE_SYNCED_Y LFO_RATE_Y
+#define LFO_RATE_SYNCED_W LFO_RATE_W
+#define LFO_RATE_SYNCED_H LFO_RATE_H
+#define LFO_RATE_SYNCED_N 66
+
+//#define LFO_SYNC_X LFO_SYNC_X
+//#define LFO_SYNC_Y LFO_SYNC_Y
+//#define LFO_SYNC_W LFO_SYNC_W
+//#define LFO_SYNC_H LFO_SYNC_H
+#define LFO_SYNC_N 4
+
+#define FINE_TUNE_X FINETUNE_X
+#define FINE_TUNE_Y FINETUNE_Y
+#define FINE_TUNE_W FINETUNE_W
+#define FINE_TUNE_H FINETUNE_H
+#define FINE_TUNE_N 66
+
+//#define GLIDE_RATE_X GLIDE_RATE_X
+//#define GLIDE_RATE_Y GLIDE_RATE_Y
+//#define GLIDE_RATE_W GLIDE_RATE_W
+//#define GLIDE_RATE_H GLIDE_RATE_H
+#define GLIDE_RATE_N 66
+
+#define MW_SOURCE_X MODBUS_MW_SOUR_X
+#define MW_SOURCE_Y MODBUS_MW_SOUR_Y
+#define MW_SOURCE_W MODBUS_MW_SOUR_W
+#define MW_SOURCE_H MODBUS_MW_SOUR_H
+#define MW_SOURCE_N 5
+
+#define MW_DESTINATION_X MODBUS_MW_DEST_X
+#define MW_DESTINATION_Y MODBUS_MW_DEST_Y
+#define MW_DESTINATION_W MODBUS_MW_DEST_W
+#define MW_DESTINATION_H MODBUS_MW_DEST_H
+#define MW_DESTINATION_N 6
+
+#define MW_SHAPING_X MODBUS_MW_SHAP_X
+#define MW_SHAPING_Y MODBUS_MW_SHAP_Y
+#define MW_SHAPING_W MODBUS_MW_SHAP_W
+#define MW_SHAPING_H MODBUS_MW_SHAP_H
+#define MW_SHAPING_N 4
+
+#define MW_AMOUNT_X MODBUS_MW_AMOU_X
+#define MW_AMOUNT_Y MODBUS_MW_AMOU_Y
+#define MW_AMOUNT_W MODBUS_MW_AMOU_W
+#define MW_AMOUNT_H MODBUS_MW_AMOU_H
+#define MW_AMOUNT_N 66
+
+#define ON_SOURCE_X MODBUS_ON_SOUR_X
+#define ON_SOURCE_Y MODBUS_ON_SOUR_Y
+#define ON_SOURCE_W MODBUS_ON_SOUR_W
+#define ON_SOURCE_H MODBUS_ON_SOUR_H
+#define ON_SOURCE_N 5
+
+#define ON_DESTINATION_X MODBUS_ON_DEST_X
+#define ON_DESTINATION_Y MODBUS_ON_DEST_Y
+#define ON_DESTINATION_W MODBUS_ON_DEST_W
+#define ON_DESTINATION_H MODBUS_ON_DEST_H
+#define ON_DESTINATION_N 6
+
+#define ON_SHAPING_X MODBUS_ON_SHAP_X
+#define ON_SHAPING_Y MODBUS_ON_SHAP_Y
+#define ON_SHAPING_W MODBUS_ON_SHAP_W
+#define ON_SHAPING_H MODBUS_ON_SHAP_H
+#define ON_SHAPING_N 4
+
+#define ON_AMOUNT_X MODBUS_ON_AMOU_X
+#define ON_AMOUNT_Y MODBUS_ON_AMOU_Y
+#define ON_AMOUNT_W MODBUS_ON_AMOU_W
+#define ON_AMOUNT_H MODBUS_ON_AMOU_H
+#define ON_AMOUNT_N 66
+
+#define OSC1_OCTAVE_X OSC1_OCT_X
+#define OSC1_OCTAVE_Y OSC1_OCT_Y
+#define OSC1_OCTAVE_W OSC1_OCT_W
+#define OSC1_OCTAVE_H OSC1_OCT_H
+#define OSC1_OCTAVE_N 6
+
+//#define OSC1_WAVE_X OSC1_WAVE_X
+//#define OSC1_WAVE_Y OSC1_WAVE_Y
+//#define OSC1_WAVE_W OSC1_WAVE_W
+//#define OSC1_WAVE_H OSC1_WAVE_H
+#define OSC1_WAVE_N 66
+
+#define OSC2_FREQ_NORMAL_X OSC2_FREQ_X
+#define OSC2_FREQ_NORMAL_Y OSC2_FREQ_Y
+#define OSC2_FREQ_NORMAL_W OSC2_FREQ_W
+#define OSC2_FREQ_NORMAL_H OSC2_FREQ_H
+#define OSC2_FREQ_NORMAL_N 66
+
+#define OSC2_FREQ_SENSITIVE_X OSC2_FREQ_X
+#define OSC2_FREQ_SENSITIVE_Y OSC2_FREQ_Y
+#define OSC2_FREQ_SENSITIVE_W OSC2_FREQ_W
+#define OSC2_FREQ_SENSITIVE_H OSC2_FREQ_H
+#define OSC2_FREQ_SENSITIVE_N 66
+
+#define OSC2_FREQ_SEMITONES_X OSC2_FREQ_X
+#define OSC2_FREQ_SEMITONES_Y OSC2_FREQ_Y
+#define OSC2_FREQ_SEMITONES_W OSC2_FREQ_W
+#define OSC2_FREQ_SEMITONES_H OSC2_FREQ_H
+#define OSC2_FREQ_SEMITONES_N 66
+
+#define OSC2_OCTAVE_X OSC2_OCT_X
+#define OSC2_OCTAVE_Y OSC2_OCT_Y
+#define OSC2_OCTAVE_W OSC2_OCT_W
+#define OSC2_OCTAVE_H OSC2_OCT_H
+#define OSC2_OCTAVE_N 6
+
+//#define OSC2_WAVE_X OSC2_WAVE_X
+//#define OSC2_WAVE_Y OSC2_WAVE_Y
+//#define OSC2_WAVE_W OSC2_WAVE_W
+//#define OSC2_WAVE_H OSC2_WAVE_H
+#define OSC2_WAVE_N 66
+
+#define OSC3_FREQ_NORMAL_X OSC3_FREQ_X
+#define OSC3_FREQ_NORMAL_Y OSC3_FREQ_Y
+#define OSC3_FREQ_NORMAL_W OSC3_FREQ_W
+#define OSC3_FREQ_NORMAL_H OSC3_FREQ_H
+#define OSC3_FREQ_NORMAL_N 66
+
+#define OSC3_FREQ_SENSITIVE_X OSC3_FREQ_X
+#define OSC3_FREQ_SENSITIVE_Y OSC3_FREQ_Y
+#define OSC3_FREQ_SENSITIVE_W OSC3_FREQ_W
+#define OSC3_FREQ_SENSITIVE_H OSC3_FREQ_H
+#define OSC3_FREQ_SENSITIVE_N 66
+
+#define OSC3_FREQ_SEMITONES_X OSC3_FREQ_X
+#define OSC3_FREQ_SEMITONES_Y OSC3_FREQ_Y
+#define OSC3_FREQ_SEMITONES_W OSC3_FREQ_W
+#define OSC3_FREQ_SEMITONES_H OSC3_FREQ_H
+#define OSC3_FREQ_SEMITONES_N 66
+
+#define OSC3_OCTAVE_X OSC3_OCT_X
+#define OSC3_OCTAVE_Y OSC3_OCT_Y
+#define OSC3_OCTAVE_W OSC3_OCT_W
+#define OSC3_OCTAVE_H OSC3_OCT_H
+#define OSC3_OCTAVE_N 6
+
+//#define OSC3_WAVE_X OSC3_WAVE_X
+//#define OSC3_WAVE_Y OSC3_WAVE_Y
+//#define OSC3_WAVE_W OSC3_WAVE_W
+//#define OSC3_WAVE_H OSC3_WAVE_H
+#define OSC3_WAVE_N 66
+
+#define ONE_TWO_SYNC_X _12SYNC_X
+#define ONE_TWO_SYNC_Y _12SYNC_Y
+#define ONE_TWO_SYNC_W _12SYNC_W
+#define ONE_TWO_SYNC_H _12SYNC_H
+#define ONE_TWO_SYNC_N 2
+
+#define THREE_ONE_FM_X _31FM_X
+#define THREE_ONE_FM_Y _31FM_Y
+#define THREE_ONE_FM_W _31FM_W
+#define THREE_ONE_FM_H _31FM_H
+#define THREE_ONE_FM_N 2
+
+#define THREE_KB_CONTROL_X _3KBCONT_X
+#define THREE_KB_CONTROL_Y _3KBCONT_Y
+#define THREE_KB_CONTROL_W _3KBCONT_W
+#define THREE_KB_CONTROL_H _3KBCONT_H
+#define THREE_KB_CONTROL_N 2
+
+#define THREE_FREQUENCY_X _3FREQ_X
+#define THREE_FREQUENCY_Y _3FREQ_Y
+#define THREE_FREQUENCY_W _3FREQ_W
+#define THREE_FREQUENCY_H _3FREQ_H
+#define THREE_FREQUENCY_N 2
+
+#define OSC1_MIX_X MIXER_OSC1_X
+#define OSC1_MIX_Y MIXER_OSC1_Y
+#define OSC1_MIX_W MIXER_OSC1_W
+#define OSC1_MIX_H MIXER_OSC1_H
+#define OSC1_MIX_N 66
+
+#define OSC1_ON_X MIX_OSC1_SWI_X
+#define OSC1_ON_Y MIX_OSC1_SWI_Y
+#define OSC1_ON_W MIX_OSC1_SWI_W
+#define OSC1_ON_H MIX_OSC1_SWI_H
+#define OSC1_ON_N 2
+
+#define OSC2_MIX_X MIXER_OSC2_X
+#define OSC2_MIX_Y MIXER_OSC2_Y
+#define OSC2_MIX_W MIXER_OSC2_W
+#define OSC2_MIX_H MIXER_OSC2_H
+#define OSC2_MIX_N 66
+
+#define OSC2_ON_X MIX_OSC2_SWI_X
+#define OSC2_ON_Y MIX_OSC2_SWI_Y
+#define OSC2_ON_W MIX_OSC2_SWI_W
+#define OSC2_ON_H MIX_OSC2_SWI_H
+#define OSC2_ON_N 2
+
+#define OSC3_MIX_X MIXER_OSC3_X
+#define OSC3_MIX_Y MIXER_OSC3_Y
+#define OSC3_MIX_W MIXER_OSC3_W
+#define OSC3_MIX_H MIXER_OSC3_H
+#define OSC3_MIX_N 66
+
+#define OSC3_ON_X MIX_OSC3_SWI_X
+#define OSC3_ON_Y MIX_OSC3_SWI_Y
+#define OSC3_ON_W MIX_OSC3_SWI_W
+#define OSC3_ON_H MIX_OSC3_SWI_H
+#define OSC3_ON_N 2
+
+#define NOISE_MIX_X MIXER_NOISE_X
+#define NOISE_MIX_Y MIXER_NOISE_Y
+#define NOISE_MIX_W MIXER_NOISE_W
+#define NOISE_MIX_H MIXER_NOISE_H
+#define NOISE_MIX_N 66
+
+#define NOISE_ON_X MIX_NOI_SWI_X
+#define NOISE_ON_Y MIX_NOI_SWI_Y
+#define NOISE_ON_W MIX_NOI_SWI_W
+#define NOISE_ON_H MIX_NOI_SWI_H
+#define NOISE_ON_N 2
+
+#define CUTOFF_X FILT_CUTOFF_X
+#define CUTOFF_Y FILT_CUTOFF_Y
+#define CUTOFF_W FILT_CUTOFF_W
+#define CUTOFF_H FILT_CUTOFF_H
+#define CUTOFF_N 66
+
+#define SPACING_X FILT_SPACING_X
+#define SPACING_Y FILT_SPACING_Y
+#define SPACING_W FILT_SPACING_W
+#define SPACING_H FILT_SPACING_H
+#define SPACING_N 66
+
+#define RESONANCE_X FILT_RES_X
+#define RESONANCE_Y FILT_RES_Y
+#define RESONANCE_W FILT_RES_W
+#define RESONANCE_H FILT_RES_H
+#define RESONANCE_N 66
+
+#define KB_CONT_AMOUNT_X FILT_KB_AM_X
+#define KB_CONT_AMOUNT_Y FILT_KB_AM_Y
+#define KB_CONT_AMOUNT_W FILT_KB_AM_W
+#define KB_CONT_AMOUNT_H FILT_KB_AM_H
+#define KB_CONT_AMOUNT_N 66
+
+#define MODE_X FILT_MODE_X
+#define MODE_Y FILT_MODE_Y
+#define MODE_W FILT_MODE_W
+#define MODE_H FILT_MODE_H
+#define MODE_N 2
+
+#define FILTER_ATTACK_X FILT_ENV_A_X
+#define FILTER_ATTACK_Y FILT_ENV_A_Y
+#define FILTER_ATTACK_W FILT_ENV_A_W
+#define FILTER_ATTACK_H FILT_ENV_A_H
+#define FILTER_ATTACK_N 66
+
+#define FILTER_DECAY_X FILT_ENV_D_X
+#define FILTER_DECAY_Y FILT_ENV_D_Y
+#define FILTER_DECAY_W FILT_ENV_D_W
+#define FILTER_DECAY_H FILT_ENV_D_H
+#define FILTER_DECAY_N 66
+
+#define FILTER_SUSTAIN_X FILT_ENV_S_X
+#define FILTER_SUSTAIN_Y FILT_ENV_S_Y
+#define FILTER_SUSTAIN_W FILT_ENV_S_W
+#define FILTER_SUSTAIN_H FILT_ENV_S_H
+#define FILTER_SUSTAIN_N 66
+
+#define FILTER_RELEASE_X FILT_ENV_R_X
+#define FILTER_RELEASE_Y FILT_ENV_R_Y
+#define FILTER_RELEASE_W FILT_ENV_R_W
+#define FILTER_RELEASE_H FILT_ENV_R_H
+#define FILTER_RELEASE_N 66
+
+#define FILTER_AMOUNT_X FILT_ENV_AM_X
+#define FILTER_AMOUNT_Y FILT_ENV_AM_Y
+#define FILTER_AMOUNT_W FILT_ENV_AM_W
+#define FILTER_AMOUNT_H FILT_ENV_AM_H
+#define FILTER_AMOUNT_N 66
+
+#define VOLUME_ATTACK_X VOL_ENV_A_X
+#define VOLUME_ATTACK_Y VOL_ENV_A_Y
+#define VOLUME_ATTACK_W VOL_ENV_A_W
+#define VOLUME_ATTACK_H VOL_ENV_A_H
+#define VOLUME_ATTACK_N 66
+
+#define VOLUME_DECAY_X VOL_ENV_D_X
+#define VOLUME_DECAY_Y VOL_ENV_D_Y
+#define VOLUME_DECAY_W VOL_ENV_D_W
+#define VOLUME_DECAY_H VOL_ENV_D_H
+#define VOLUME_DECAY_N 66
+
+#define VOLUME_SUSTAIN_X VOL_ENV_S_X
+#define VOLUME_SUSTAIN_Y VOL_ENV_S_Y
+#define VOLUME_SUSTAIN_W VOL_ENV_S_W
+#define VOLUME_SUSTAIN_H VOL_ENV_S_H
+#define VOLUME_SUSTAIN_N 66
+
+#define VOLUME_RELEASE_X VOL_ENV_R_X
+#define VOLUME_RELEASE_Y VOL_ENV_R_Y
+#define VOLUME_RELEASE_W VOL_ENV_R_W
+#define VOLUME_RELEASE_H VOL_ENV_R_H
+#define VOLUME_RELEASE_N 66
+
+#define MASTER_VOLUME_X VOLUME_X
+#define MASTER_VOLUME_Y VOLUME_Y
+#define MASTER_VOLUME_W VOLUME_W
+#define MASTER_VOLUME_H VOLUME_H
+#define MASTER_VOLUME_N 66
+
+#define OSC2_FREQ_SENSITIVITY_X PROG_OSC2_X
+#define OSC2_FREQ_SENSITIVITY_Y PROG_OSC2_Y
+#define OSC2_FREQ_SENSITIVITY_W PROG_OSC2_W
+#define OSC2_FREQ_SENSITIVITY_H PROG_OSC2_H
+#define OSC2_FREQ_SENSITIVITY_N 3
+
+#define OSC3_FREQ_SENSITIVITY_X PROG_OSC3_X
+#define OSC3_FREQ_SENSITIVITY_Y PROG_OSC3_Y
+#define OSC3_FREQ_SENSITIVITY_W PROG_OSC3_W
+#define OSC3_FREQ_SENSITIVITY_H PROG_OSC3_H
+#define OSC3_FREQ_SENSITIVITY_N 3
+
+#define RELEASE_ON_X PROG_RELEASE_X
+#define RELEASE_ON_Y PROG_RELEASE_Y
+#define RELEASE_ON_W PROG_RELEASE_W
+#define RELEASE_ON_H PROG_RELEASE_H
+#define RELEASE_ON_N 2
+
+// popups
+#define PITCH_RANGE_X 279
+#define PITCH_RANGE_Y 32
+#define PITCH_RANGE_W 35
+#define PITCH_RANGE_H 22
+
+#define MW_PGM_SOURCE_X 184
+#define MW_PGM_SOURCE_Y 487
+#define MW_PGM_SOURCE_W 70
+#define MW_PGM_SOURCE_H 18
+
+#define MW_PGM_DEST_X 184
+#define MW_PGM_DEST_Y 511
+#define MW_PGM_DEST_W 70
+#define MW_PGM_DEST_H 18
+
+#define MW_PGM_SHAPING_X 184
+#define MW_PGM_SHAPING_Y 534
+#define MW_PGM_SHAPING_W 70
+#define MW_PGM_SHAPING_H 18
+
+#define ON_PGM_SOURCE_X 309
+#define ON_PGM_SOURCE_Y 487
+#define ON_PGM_SOURCE_W 70
+#define ON_PGM_SOURCE_H 18
+
+#define ON_PGM_DEST_X 309
+#define ON_PGM_DEST_Y 511
+#define ON_PGM_DEST_W 70
+#define ON_PGM_DEST_H 18
+
+#define ON_PGM_SHAPING_X 309
+#define ON_PGM_SHAPING_Y 534
+#define ON_PGM_SHAPING_W 70
+#define ON_PGM_SHAPING_H 18
+
+#define LP_POLES_X 434
+#define LP_POLES_Y 487
+#define LP_POLES_W 70
+#define LP_POLES_H 18
+
+#define HP_POLES_X 434
+#define HP_POLES_Y 511
+#define HP_POLES_W 70
+#define HP_POLES_H 18
+
+#define FILTER_CIRCUIT_X 434
+#define FILTER_CIRCUIT_Y 534
+#define FILTER_CIRCUIT_W 70
+#define FILTER_CIRCUIT_H 18
+
+#define NOISE_CIRCUIT_X 559
+#define NOISE_CIRCUIT_Y 487
+#define NOISE_CIRCUIT_W 70
+#define NOISE_CIRCUIT_H 18
+
+#define GATE_X 559
+#define GATE_Y 511
+#define GATE_W 70
+#define GATE_H 18
+
+#define KB_MODE_X 559
+#define KB_MODE_Y 534
+#define KB_MODE_W 70
+#define KB_MODE_H 18
+
+// These buttons need scaling for dpi
+#define UP_ARROW_X_EDITOR (int)(557*editor->getXScale()+0.5f)
+#define UP_ARROW_Y_EDITOR (int)(28*editor->getYScale()+0.5f)
+#define UP_ARROW_W_EDITOR (int)(33*editor->getXScale()+0.5f)
+#define UP_ARROW_H_EDITOR (int)(14*editor->getYScale()+0.5f)
+
+#define UP_ARROW_X_SCALED (int)(557*getXScale()+0.5f)
+#define UP_ARROW_Y_SCALED (int)(28*getYScale()+0.5f)
+#define UP_ARROW_W_SCALED (int)(33*getXScale()+0.5f)
+#define UP_ARROW_H_SCALED (int)(14*getYScale()+0.5f)
+
+#define DOWN_ARROW_X_EDITOR (int)(557*editor->getXScale()+0.5f)
+#define DOWN_ARROW_Y_EDITOR (int)(42*editor->getYScale()+0.5f)
+#define DOWN_ARROW_W_EDITOR (int)(33*editor->getXScale()+0.5f)
+#define DOWN_ARROW_H_EDITOR (int)(18*editor->getYScale()+0.5f)
+
+#define DOWN_ARROW_X_SCALED (int)(557*getXScale()+0.5f)
+#define DOWN_ARROW_Y_SCALED (int)(42*getYScale()+0.5f)
+#define DOWN_ARROW_W_SCALED (int)(33*getXScale()+0.5f)
+#define DOWN_ARROW_H_SCALED (int)(18*getYScale()+0.5f)
+
+#define OPEN_PATCH_X_EDITOR (int)(589*editor->getXScale()+0.5f)
+#define OPEN_PATCH_Y_EDITOR (int)(28*editor->getYScale()+0.5f)
+#define OPEN_PATCH_W_EDITOR (int)(33*editor->getXScale()+0.5f)
+#define OPEN_PATCH_H_EDITOR (int)(32*editor->getYScale()+0.5f)
+
+#define OPEN_PATCH_X_SCALED (int)(589*getXScale()+0.5f)
+#define OPEN_PATCH_Y_SCALED (int)(28*getYScale()+0.5f)
+#define OPEN_PATCH_W_SCALED (int)(33*getXScale()+0.5f)
+#define OPEN_PATCH_H_SCALED (int)(32*getYScale()+0.5f)
+
+#define SAVE_PATCH_X_EDITOR (int)(622*editor->getXScale()+0.5f)
+#define SAVE_PATCH_Y_EDITOR (int)(28*editor->getYScale()+0.5f)
+#define SAVE_PATCH_W_EDITOR (int)(33*editor->getXScale()+0.5f)
+#define SAVE_PATCH_H_EDITOR (int)(32*editor->getYScale()+0.5f)
+
+#define SAVE_PATCH_X_SCALED (int)(622*getXScale()+0.5f)
+#define SAVE_PATCH_Y_SCALED (int)(28*getYScale()+0.5f)
+#define SAVE_PATCH_W_SCALED (int)(33*getXScale()+0.5f)
+#define SAVE_PATCH_H_SCALED (int)(32*getYScale()+0.5f)
+
+#define PATCH_DISPLAY_X_EDITOR (int)(354*editor->getXScale()+0.5f)
+#define PATCH_DISPLAY_Y_EDITOR (int)(32*editor->getYScale()+0.5f)
+#define PATCH_DISPLAY_W_EDITOR (int)(194*editor->getXScale()+0.5f)
+#define PATCH_DISPLAY_H_EDITOR (int)(22*editor->getYScale()+0.5f)
+
+#define PATCH_DISPLAY_X_SCALED (int)(354*getXScale()+0.5f)
+#define PATCH_DISPLAY_Y_SCALED (int)(32*getYScale()+0.5f)
+#define PATCH_DISPLAY_W_SCALED (int)(194*getXScale()+0.5f)
+#define PATCH_DISPLAY_H_SCALED (int)(22*getYScale()+0.5f)
+
+// These images need scaling for dpi
+#define GATE_LED_X_EDITOR (int)(642*editor->getXScale()+0.5f)
+#define GATE_LED_Y_EDITOR (int)(3*editor->getYScale()+0.5f)
+#define GATE_LED_W_EDITOR (int)(25*editor->getXScale()+0.5f)
+#define GATE_LED_H_EDITOR (int)(24*editor->getYScale()+0.5f)
+
+#define GATE_LED_X_SCALED (int)(642*getXScale()+0.5f)
+#define GATE_LED_Y_SCALED (int)(3*getYScale()+0.5f)
+#define GATE_LED_W_SCALED (int)(25*getXScale()+0.5f)
+#define GATE_LED_H_SCALED (int)(24*getYScale()+0.5f)

@@ -1,0 +1,1078 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08128D601F6F3B8400E769A4 /* vstxsynth.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 08128D5D1F6F3B8400E769A4 /* vstxsynth.cpp */; settings = {COMPILER_FLAGS = "-Wno-deprecated-declarations"; }; };
+		08128D611F6F3B8400E769A4 /* vstxsynth_process.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 08128D5F1F6F3B8400E769A4 /* vstxsynth_process.cpp */; };
+		081B47871FBA406200893CA2 /* PresetList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081B47861FBA406200893CA2 /* PresetList.swift */; };
+		082939D11FBCC1F600E522A6 /* arrow_down_pressed@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C11FBCC1F400E522A6 /* arrow_down_pressed@2x.png */; };
+		082939D21FBCC1F600E522A6 /* save_normal@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C21FBCC1F400E522A6 /* save_normal@2x.png */; };
+		082939D31FBCC1F600E522A6 /* arrow_up_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C31FBCC1F400E522A6 /* arrow_up_normal.png */; };
+		082939D41FBCC1F600E522A6 /* browse_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C41FBCC1F400E522A6 /* browse_normal.png */; };
+		082939D51FBCC1F600E522A6 /* browse_normal@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C51FBCC1F500E522A6 /* browse_normal@2x.png */; };
+		082939D61FBCC1F600E522A6 /* save_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C61FBCC1F500E522A6 /* save_normal.png */; };
+		082939D71FBCC1F600E522A6 /* arrow_down_normal@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C71FBCC1F500E522A6 /* arrow_down_normal@2x.png */; };
+		082939D81FBCC1F600E522A6 /* arrow_up_pressed@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C81FBCC1F500E522A6 /* arrow_up_pressed@2x.png */; };
+		082939D91FBCC1F600E522A6 /* browse_pressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939C91FBCC1F500E522A6 /* browse_pressed.png */; };
+		082939DA1FBCC1F600E522A6 /* save_pressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939CA1FBCC1F500E522A6 /* save_pressed.png */; };
+		082939DB1FBCC1F600E522A6 /* arrow_down_pressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939CB1FBCC1F500E522A6 /* arrow_down_pressed.png */; };
+		082939DC1FBCC1F600E522A6 /* arrow_down_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939CC1FBCC1F600E522A6 /* arrow_down_normal.png */; };
+		082939DD1FBCC1F600E522A6 /* arrow_up_pressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939CD1FBCC1F600E522A6 /* arrow_up_pressed.png */; };
+		082939DE1FBCC1F600E522A6 /* browse_pressed@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939CE1FBCC1F600E522A6 /* browse_pressed@2x.png */; };
+		082939DF1FBCC1F600E522A6 /* save_pressed@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939CF1FBCC1F600E522A6 /* save_pressed@2x.png */; };
+		082939E01FBCC1F600E522A6 /* arrow_up_normal@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939D01FBCC1F600E522A6 /* arrow_up_normal@2x.png */; };
+		082939E31FBCC23900E522A6 /* led_on.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939E11FBCC23900E522A6 /* led_on.png */; };
+		082939E41FBCC23900E522A6 /* led_on@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 082939E21FBCC23900E522A6 /* led_on@2x.png */; };
+		084B9E461F702F530019F4CF /* bridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E451F702F530019F4CF /* bridge.mm */; };
+		084B9E621F70418D0019F4CF /* wavetables.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E4D1F70418D0019F4CF /* wavetables.cpp */; };
+		084B9E631F70418D0019F4CF /* resample_simd.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E511F70418D0019F4CF /* resample_simd.cpp */; };
+		084B9E641F70418D0019F4CF /* oscillators.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E571F70418D0019F4CF /* oscillators.cpp */; };
+		084B9E651F70418D0019F4CF /* envelope.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E5B1F70418D0019F4CF /* envelope.cpp */; };
+		084B9E661F70418D0019F4CF /* dsp.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E5D1F70418D0019F4CF /* dsp.cpp */; };
+		084B9E671F70418D0019F4CF /* circular.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E5F1F70418D0019F4CF /* circular.cpp */; };
+		084B9E681F70418D0019F4CF /* circular_simd.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084B9E611F70418D0019F4CF /* circular_simd.cpp */; };
+		084B9E6B1F7044070019F4CF /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 084B9E6A1F7044070019F4CF /* Accelerate.framework */; };
+		084D4F821F7470ED0019F4CE /* vstxsynth_programs.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 084D4F801F7470ED0019F4CE /* vstxsynth_programs.cpp */; };
+		08DD705D1F6FB6F80026957C /* editor.mm in Sources */ = {isa = PBXBuildFile; fileRef = 08DD705B1F6FB6F80026957C /* editor.mm */; };
+		08F4238B1F6F4A4E00652E1A /* VSTViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 08F4238A1F6F4A4E00652E1A /* VSTViewController.xib */; };
+		08F4238E1F6F4ADE00652E1A /* VSTViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F4238D1F6F4ADE00652E1A /* VSTViewController.swift */; };
+		08F424071F6F4B1F00652E1A /* 3freq-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F4238F1F6F4B1F00652E1A /* 3freq-filmstrip.png */; };
+		08F424081F6F4B1F00652E1A /* 3freq-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423901F6F4B1F00652E1A /* 3freq-filmstrip@2x.png */; };
+		08F424091F6F4B1F00652E1A /* 3kbcont-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423911F6F4B1F00652E1A /* 3kbcont-filmstrip.png */; };
+		08F4240A1F6F4B1F00652E1A /* 3kbcont-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423921F6F4B1F00652E1A /* 3kbcont-filmstrip@2x.png */; };
+		08F4240B1F6F4B1F00652E1A /* 12sync-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423931F6F4B1F00652E1A /* 12sync-filmstrip.png */; };
+		08F4240C1F6F4B1F00652E1A /* 12sync-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423941F6F4B1F00652E1A /* 12sync-filmstrip@2x.png */; };
+		08F4240D1F6F4B1F00652E1A /* 31fm-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423951F6F4B1F00652E1A /* 31fm-filmstrip.png */; };
+		08F4240E1F6F4B1F00652E1A /* 31fm-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423961F6F4B1F00652E1A /* 31fm-filmstrip@2x.png */; };
+		08F4241B1F6F4B1F00652E1A /* env_filt_a-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423A31F6F4B1F00652E1A /* env_filt_a-filmstrip.png */; };
+		08F4241C1F6F4B1F00652E1A /* env_filt_a-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423A41F6F4B1F00652E1A /* env_filt_a-filmstrip@2x.png */; };
+		08F4241D1F6F4B1F00652E1A /* env_filt_amo-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423A51F6F4B1F00652E1A /* env_filt_amo-filmstrip.png */; };
+		08F4241E1F6F4B1F00652E1A /* env_filt_amo-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423A61F6F4B1F00652E1A /* env_filt_amo-filmstrip@2x.png */; };
+		08F4241F1F6F4B1F00652E1A /* env_filt_d-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423A71F6F4B1F00652E1A /* env_filt_d-filmstrip.png */; };
+		08F424201F6F4B1F00652E1A /* env_filt_d-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423A81F6F4B1F00652E1A /* env_filt_d-filmstrip@2x.png */; };
+		08F424211F6F4B1F00652E1A /* env_filt_r-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423A91F6F4B1F00652E1A /* env_filt_r-filmstrip.png */; };
+		08F424221F6F4B1F00652E1A /* env_filt_r-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423AA1F6F4B1F00652E1A /* env_filt_r-filmstrip@2x.png */; };
+		08F424231F6F4B1F00652E1A /* env_filt_s-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423AB1F6F4B1F00652E1A /* env_filt_s-filmstrip.png */; };
+		08F424241F6F4B1F00652E1A /* env_filt_s-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423AC1F6F4B1F00652E1A /* env_filt_s-filmstrip@2x.png */; };
+		08F424251F6F4B1F00652E1A /* env_vol_a-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423AD1F6F4B1F00652E1A /* env_vol_a-filmstrip.png */; };
+		08F424261F6F4B1F00652E1A /* env_vol_a-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423AE1F6F4B1F00652E1A /* env_vol_a-filmstrip@2x.png */; };
+		08F424271F6F4B1F00652E1A /* env_vol_d-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423AF1F6F4B1F00652E1A /* env_vol_d-filmstrip.png */; };
+		08F424281F6F4B1F00652E1A /* env_vol_d-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B01F6F4B1F00652E1A /* env_vol_d-filmstrip@2x.png */; };
+		08F424291F6F4B1F00652E1A /* env_vol_r-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B11F6F4B1F00652E1A /* env_vol_r-filmstrip.png */; };
+		08F4242A1F6F4B1F00652E1A /* env_vol_r-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B21F6F4B1F00652E1A /* env_vol_r-filmstrip@2x.png */; };
+		08F4242B1F6F4B1F00652E1A /* env_vol_s-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B31F6F4B1F00652E1A /* env_vol_s-filmstrip.png */; };
+		08F4242C1F6F4B1F00652E1A /* env_vol_s-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B41F6F4B1F00652E1A /* env_vol_s-filmstrip@2x.png */; };
+		08F4242D1F6F4B1F00652E1A /* filter_cutoff-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B51F6F4B1F00652E1A /* filter_cutoff-filmstrip.png */; };
+		08F4242E1F6F4B1F00652E1A /* filter_cutoff-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B61F6F4B1F00652E1A /* filter_cutoff-filmstrip@2x.png */; };
+		08F4242F1F6F4B1F00652E1A /* filter_kba-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B71F6F4B1F00652E1A /* filter_kba-filmstrip.png */; };
+		08F424301F6F4B1F00652E1A /* filter_kba-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B81F6F4B1F00652E1A /* filter_kba-filmstrip@2x.png */; };
+		08F424311F6F4B1F00652E1A /* filter_mode_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423B91F6F4B1F00652E1A /* filter_mode_swi-filmstrip.png */; };
+		08F424321F6F4B1F00652E1A /* filter_mode_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423BA1F6F4B1F00652E1A /* filter_mode_swi-filmstrip@2x.png */; };
+		08F424331F6F4B1F00652E1A /* filter_resonance-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423BB1F6F4B1F00652E1A /* filter_resonance-filmstrip.png */; };
+		08F424341F6F4B1F00652E1A /* filter_resonance-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423BC1F6F4B1F00652E1A /* filter_resonance-filmstrip@2x.png */; };
+		08F424351F6F4B1F00652E1A /* filter_spacing-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423BD1F6F4B1F00652E1A /* filter_spacing-filmstrip.png */; };
+		08F424361F6F4B1F00652E1A /* filter_spacing-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423BE1F6F4B1F00652E1A /* filter_spacing-filmstrip@2x.png */; };
+		08F424371F6F4B1F00652E1A /* finetune-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423BF1F6F4B1F00652E1A /* finetune-filmstrip.png */; };
+		08F424381F6F4B1F00652E1A /* finetune-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C01F6F4B1F00652E1A /* finetune-filmstrip@2x.png */; };
+		08F424391F6F4B1F00652E1A /* gliderate-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C11F6F4B1F00652E1A /* gliderate-filmstrip.png */; };
+		08F4243A1F6F4B1F00652E1A /* gliderate-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C21F6F4B1F00652E1A /* gliderate-filmstrip@2x.png */; };
+		08F4243D1F6F4B1F00652E1A /* lfo_rate-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C51F6F4B1F00652E1A /* lfo_rate-filmstrip.png */; };
+		08F4243E1F6F4B1F00652E1A /* lfo_rate-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C61F6F4B1F00652E1A /* lfo_rate-filmstrip@2x.png */; };
+		08F4243F1F6F4B1F00652E1A /* lfo_sync-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C71F6F4B1F00652E1A /* lfo_sync-filmstrip.png */; };
+		08F424401F6F4B1F00652E1A /* lfo_sync-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C81F6F4B1F00652E1A /* lfo_sync-filmstrip@2x.png */; };
+		08F424411F6F4B1F00652E1A /* mix_noise_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423C91F6F4B1F00652E1A /* mix_noise_swi-filmstrip.png */; };
+		08F424421F6F4B1F00652E1A /* mix_noise_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423CA1F6F4B1F00652E1A /* mix_noise_swi-filmstrip@2x.png */; };
+		08F424431F6F4B1F00652E1A /* mix_osc1_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423CB1F6F4B1F00652E1A /* mix_osc1_swi-filmstrip.png */; };
+		08F424441F6F4B1F00652E1A /* mix_osc1_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423CC1F6F4B1F00652E1A /* mix_osc1_swi-filmstrip@2x.png */; };
+		08F424451F6F4B1F00652E1A /* mix_osc2_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423CD1F6F4B1F00652E1A /* mix_osc2_swi-filmstrip.png */; };
+		08F424461F6F4B1F00652E1A /* mix_osc2_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423CE1F6F4B1F00652E1A /* mix_osc2_swi-filmstrip@2x.png */; };
+		08F424471F6F4B1F00652E1A /* mix_osc3_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423CF1F6F4B1F00652E1A /* mix_osc3_swi-filmstrip.png */; };
+		08F424481F6F4B1F00652E1A /* mix_osc3_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D01F6F4B1F00652E1A /* mix_osc3_swi-filmstrip@2x.png */; };
+		08F424491F6F4B1F00652E1A /* mixer_osc1-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D11F6F4B1F00652E1A /* mixer_osc1-filmstrip.png */; };
+		08F4244A1F6F4B1F00652E1A /* mixer_osc1-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D21F6F4B1F00652E1A /* mixer_osc1-filmstrip@2x.png */; };
+		08F4244B1F6F4B1F00652E1A /* mixer_osc2-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D31F6F4B1F00652E1A /* mixer_osc2-filmstrip.png */; };
+		08F4244C1F6F4B1F00652E1A /* mixer_osc2-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D41F6F4B1F00652E1A /* mixer_osc2-filmstrip@2x.png */; };
+		08F4244D1F6F4B1F00652E1A /* mixer_osc3-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D51F6F4B1F00652E1A /* mixer_osc3-filmstrip.png */; };
+		08F4244E1F6F4B1F00652E1A /* mixer_osc3-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D61F6F4B1F00652E1A /* mixer_osc3-filmstrip@2x.png */; };
+		08F4244F1F6F4B1F00652E1A /* modbus_mw_amount-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D71F6F4B1F00652E1A /* modbus_mw_amount-filmstrip.png */; };
+		08F424501F6F4B1F00652E1A /* modbus_mw_amount-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D81F6F4B1F00652E1A /* modbus_mw_amount-filmstrip@2x.png */; };
+		08F424511F6F4B1F00652E1A /* modbus_mw_dest-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423D91F6F4B1F00652E1A /* modbus_mw_dest-filmstrip.png */; };
+		08F424521F6F4B1F00652E1A /* modbus_mw_dest-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423DA1F6F4B1F00652E1A /* modbus_mw_dest-filmstrip@2x.png */; };
+		08F424531F6F4B1F00652E1A /* modbus_mw_shap-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423DB1F6F4B1F00652E1A /* modbus_mw_shap-filmstrip.png */; };
+		08F424541F6F4B1F00652E1A /* modbus_mw_shap-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423DC1F6F4B1F00652E1A /* modbus_mw_shap-filmstrip@2x.png */; };
+		08F424551F6F4B1F00652E1A /* modbus_mw_sour-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423DD1F6F4B1F00652E1A /* modbus_mw_sour-filmstrip.png */; };
+		08F424561F6F4B1F00652E1A /* modbus_mw_sour-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423DE1F6F4B1F00652E1A /* modbus_mw_sour-filmstrip@2x.png */; };
+		08F424571F6F4B1F00652E1A /* modbus_on_amount-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423DF1F6F4B1F00652E1A /* modbus_on_amount-filmstrip.png */; };
+		08F424581F6F4B1F00652E1A /* modbus_on_amount-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E01F6F4B1F00652E1A /* modbus_on_amount-filmstrip@2x.png */; };
+		08F424591F6F4B1F00652E1A /* modbus_on_dest-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E11F6F4B1F00652E1A /* modbus_on_dest-filmstrip.png */; };
+		08F4245A1F6F4B1F00652E1A /* modbus_on_dest-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E21F6F4B1F00652E1A /* modbus_on_dest-filmstrip@2x.png */; };
+		08F4245B1F6F4B1F00652E1A /* modbus_on_shap-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E31F6F4B1F00652E1A /* modbus_on_shap-filmstrip.png */; };
+		08F4245C1F6F4B1F00652E1A /* modbus_on_shap-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E41F6F4B1F00652E1A /* modbus_on_shap-filmstrip@2x.png */; };
+		08F4245D1F6F4B1F00652E1A /* modbus_on_sour-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E51F6F4B1F00652E1A /* modbus_on_sour-filmstrip.png */; };
+		08F4245E1F6F4B1F00652E1A /* modbus_on_sour-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E61F6F4B1F00652E1A /* modbus_on_sour-filmstrip@2x.png */; };
+		08F4245F1F6F4B1F00652E1A /* noise-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E71F6F4B1F00652E1A /* noise-filmstrip.png */; };
+		08F424601F6F4B1F00652E1A /* noise-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E81F6F4B1F00652E1A /* noise-filmstrip@2x.png */; };
+		08F424611F6F4B1F00652E1A /* osc1_oct-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423E91F6F4B1F00652E1A /* osc1_oct-filmstrip.png */; };
+		08F424621F6F4B1F00652E1A /* osc1_oct-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423EA1F6F4B1F00652E1A /* osc1_oct-filmstrip@2x.png */; };
+		08F424631F6F4B1F00652E1A /* osc1_wave-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423EB1F6F4B1F00652E1A /* osc1_wave-filmstrip.png */; };
+		08F424641F6F4B1F00652E1A /* osc1_wave-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423EC1F6F4B1F00652E1A /* osc1_wave-filmstrip@2x.png */; };
+		08F424651F6F4B1F00652E1A /* osc2_freq-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423ED1F6F4B1F00652E1A /* osc2_freq-filmstrip.png */; };
+		08F424661F6F4B1F00652E1A /* osc2_freq-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423EE1F6F4B1F00652E1A /* osc2_freq-filmstrip@2x.png */; };
+		08F424671F6F4B1F00652E1A /* osc2_oct-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423EF1F6F4B1F00652E1A /* osc2_oct-filmstrip.png */; };
+		08F424681F6F4B1F00652E1A /* osc2_oct-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F01F6F4B1F00652E1A /* osc2_oct-filmstrip@2x.png */; };
+		08F424691F6F4B1F00652E1A /* osc2_wave-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F11F6F4B1F00652E1A /* osc2_wave-filmstrip.png */; };
+		08F4246A1F6F4B1F00652E1A /* osc2_wave-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F21F6F4B1F00652E1A /* osc2_wave-filmstrip@2x.png */; };
+		08F4246B1F6F4B1F00652E1A /* osc3_freq-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F31F6F4B1F00652E1A /* osc3_freq-filmstrip.png */; };
+		08F4246C1F6F4B1F00652E1A /* osc3_freq-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F41F6F4B1F00652E1A /* osc3_freq-filmstrip@2x.png */; };
+		08F4246D1F6F4B1F00652E1A /* osc3_oct-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F51F6F4B1F00652E1A /* osc3_oct-filmstrip.png */; };
+		08F4246E1F6F4B1F00652E1A /* osc3_oct-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F61F6F4B1F00652E1A /* osc3_oct-filmstrip@2x.png */; };
+		08F4246F1F6F4B1F00652E1A /* osc3_wave-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F71F6F4B1F00652E1A /* osc3_wave-filmstrip.png */; };
+		08F424701F6F4B1F00652E1A /* osc3_wave-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F81F6F4B1F00652E1A /* osc3_wave-filmstrip@2x.png */; };
+		08F424711F6F4B1F00652E1A /* panel.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423F91F6F4B1F00652E1A /* panel.png */; };
+		08F424721F6F4B1F00652E1A /* panel@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423FA1F6F4B1F00652E1A /* panel@2x.png */; };
+		08F424731F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423FB1F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip.png */; };
+		08F424741F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423FC1F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip@2x.png */; };
+		08F424751F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423FD1F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip.png */; };
+		08F424761F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423FE1F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip@2x.png */; };
+		08F424771F6F4B1F00652E1A /* prog_rel_swi-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F423FF1F6F4B1F00652E1A /* prog_rel_swi-filmstrip.png */; };
+		08F424781F6F4B1F00652E1A /* prog_rel_swi-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F424001F6F4B1F00652E1A /* prog_rel_swi-filmstrip@2x.png */; };
+		08F424791F6F4B1F00652E1A /* volume-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F424011F6F4B1F00652E1A /* volume-filmstrip.png */; };
+		08F4247A1F6F4B1F00652E1A /* volume-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F424021F6F4B1F00652E1A /* volume-filmstrip@2x.png */; };
+		08F4247B1F6F4B1F00652E1A /* wheel_mod-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F424031F6F4B1F00652E1A /* wheel_mod-filmstrip.png */; };
+		08F4247C1F6F4B1F00652E1A /* wheel_mod-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F424041F6F4B1F00652E1A /* wheel_mod-filmstrip@2x.png */; };
+		08F4247D1F6F4B1F00652E1A /* wheel_pitch-filmstrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F424051F6F4B1F00652E1A /* wheel_pitch-filmstrip.png */; };
+		08F4247E1F6F4B1F00652E1A /* wheel_pitch-filmstrip@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 08F424061F6F4B1F00652E1A /* wheel_pitch-filmstrip@2x.png */; };
+		08F424871F6F4BA100652E1A /* Knob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F424801F6F4BA100652E1A /* Knob.swift */; };
+		08F424881F6F4BA100652E1A /* Knob.xib in Resources */ = {isa = PBXBuildFile; fileRef = 08F424811F6F4BA100652E1A /* Knob.xib */; };
+		08F4248A1F6F4BA100652E1A /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F424831F6F4BA100652E1A /* MainView.swift */; };
+		08F4248B1F6F4BA100652E1A /* Popup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F424841F6F4BA100652E1A /* Popup.swift */; };
+		08F4248C1F6F4BA100652E1A /* Popup.xib in Resources */ = {isa = PBXBuildFile; fileRef = 08F424851F6F4BA100652E1A /* Popup.xib */; };
+		49B0BFB52CA8610600C675AF /* vstplugmain.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49B0BFB42CA8610600C675AF /* vstplugmain.cpp */; };
+		49B0BFB62CA8610600C675AF /* audioeffectx.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49B0BFB32CA8610600C675AF /* audioeffectx.cpp */; };
+		49B0BFB72CA8610600C675AF /* audioeffect.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49B0BFB12CA8610600C675AF /* audioeffect.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		08128D551F6F3B3300E769A4 /* VK-1 Viking Synthesizer.vst */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "VK-1 Viking Synthesizer.vst"; sourceTree = BUILT_PRODUCTS_DIR; };
+		08128D581F6F3B3300E769A4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		08128D5C1F6F3B8400E769A4 /* gmnames.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = gmnames.h; sourceTree = "<group>"; };
+		08128D5D1F6F3B8400E769A4 /* vstxsynth.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = vstxsynth.cpp; sourceTree = "<group>"; };
+		08128D5E1F6F3B8400E769A4 /* vstxsynth.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vstxsynth.h; sourceTree = "<group>"; };
+		08128D5F1F6F3B8400E769A4 /* vstxsynth_process.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = vstxsynth_process.cpp; sourceTree = "<group>"; };
+		081B47861FBA406200893CA2 /* PresetList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetList.swift; sourceTree = "<group>"; };
+		082939C11FBCC1F400E522A6 /* arrow_down_pressed@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "arrow_down_pressed@2x.png"; path = "Images/arrow_down_pressed@2x.png"; sourceTree = "<group>"; };
+		082939C21FBCC1F400E522A6 /* save_normal@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "save_normal@2x.png"; path = "Images/save_normal@2x.png"; sourceTree = "<group>"; };
+		082939C31FBCC1F400E522A6 /* arrow_up_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = arrow_up_normal.png; path = Images/arrow_up_normal.png; sourceTree = "<group>"; };
+		082939C41FBCC1F400E522A6 /* browse_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = browse_normal.png; path = Images/browse_normal.png; sourceTree = "<group>"; };
+		082939C51FBCC1F500E522A6 /* browse_normal@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "browse_normal@2x.png"; path = "Images/browse_normal@2x.png"; sourceTree = "<group>"; };
+		082939C61FBCC1F500E522A6 /* save_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = save_normal.png; path = Images/save_normal.png; sourceTree = "<group>"; };
+		082939C71FBCC1F500E522A6 /* arrow_down_normal@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "arrow_down_normal@2x.png"; path = "Images/arrow_down_normal@2x.png"; sourceTree = "<group>"; };
+		082939C81FBCC1F500E522A6 /* arrow_up_pressed@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "arrow_up_pressed@2x.png"; path = "Images/arrow_up_pressed@2x.png"; sourceTree = "<group>"; };
+		082939C91FBCC1F500E522A6 /* browse_pressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = browse_pressed.png; path = Images/browse_pressed.png; sourceTree = "<group>"; };
+		082939CA1FBCC1F500E522A6 /* save_pressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = save_pressed.png; path = Images/save_pressed.png; sourceTree = "<group>"; };
+		082939CB1FBCC1F500E522A6 /* arrow_down_pressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = arrow_down_pressed.png; path = Images/arrow_down_pressed.png; sourceTree = "<group>"; };
+		082939CC1FBCC1F600E522A6 /* arrow_down_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = arrow_down_normal.png; path = Images/arrow_down_normal.png; sourceTree = "<group>"; };
+		082939CD1FBCC1F600E522A6 /* arrow_up_pressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = arrow_up_pressed.png; path = Images/arrow_up_pressed.png; sourceTree = "<group>"; };
+		082939CE1FBCC1F600E522A6 /* browse_pressed@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "browse_pressed@2x.png"; path = "Images/browse_pressed@2x.png"; sourceTree = "<group>"; };
+		082939CF1FBCC1F600E522A6 /* save_pressed@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "save_pressed@2x.png"; path = "Images/save_pressed@2x.png"; sourceTree = "<group>"; };
+		082939D01FBCC1F600E522A6 /* arrow_up_normal@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "arrow_up_normal@2x.png"; path = "Images/arrow_up_normal@2x.png"; sourceTree = "<group>"; };
+		082939E11FBCC23900E522A6 /* led_on.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = led_on.png; path = Images/led_on.png; sourceTree = "<group>"; };
+		082939E21FBCC23900E522A6 /* led_on@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "led_on@2x.png"; path = "Images/led_on@2x.png"; sourceTree = "<group>"; };
+		084B9E441F702F530019F4CF /* bridge.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bridge.h; sourceTree = "<group>"; };
+		084B9E451F702F530019F4CF /* bridge.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = bridge.mm; sourceTree = "<group>"; };
+		084B9E4C1F70418D0019F4CF /* wavetables.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wavetables.h; sourceTree = "<group>"; };
+		084B9E4D1F70418D0019F4CF /* wavetables.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wavetables.cpp; sourceTree = "<group>"; };
+		084B9E4E1F70418D0019F4CF /* tanh.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tanh.h; sourceTree = "<group>"; };
+		084B9E4F1F70418D0019F4CF /* simd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = simd.h; sourceTree = "<group>"; };
+		084B9E501F70418D0019F4CF /* resample_simd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = resample_simd.h; sourceTree = "<group>"; };
+		084B9E511F70418D0019F4CF /* resample_simd.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = resample_simd.cpp; sourceTree = "<group>"; };
+		084B9E521F70418D0019F4CF /* properties.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = properties.h; sourceTree = "<group>"; };
+		084B9E531F70418D0019F4CF /* oversample.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = oversample.h; sourceTree = "<group>"; };
+		084B9E541F70418D0019F4CF /* oversample_simd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = oversample_simd.h; sourceTree = "<group>"; };
+		084B9E551F70418D0019F4CF /* outputs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = outputs.h; sourceTree = "<group>"; };
+		084B9E561F70418D0019F4CF /* oscillators.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = oscillators.h; sourceTree = "<group>"; };
+		084B9E571F70418D0019F4CF /* oscillators.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = oscillators.cpp; sourceTree = "<group>"; };
+		084B9E581F70418D0019F4CF /* oscillator_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = oscillator_table.h; sourceTree = "<group>"; };
+		084B9E591F70418D0019F4CF /* JukeboxTypes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JukeboxTypes.h; sourceTree = "<group>"; };
+		084B9E5A1F70418D0019F4CF /* envelope.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = envelope.h; sourceTree = "<group>"; };
+		084B9E5B1F70418D0019F4CF /* envelope.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = envelope.cpp; sourceTree = "<group>"; };
+		084B9E5C1F70418D0019F4CF /* dsp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dsp.h; sourceTree = "<group>"; };
+		084B9E5D1F70418D0019F4CF /* dsp.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = dsp.cpp; sourceTree = "<group>"; };
+		084B9E5E1F70418D0019F4CF /* circular.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = circular.h; sourceTree = "<group>"; };
+		084B9E5F1F70418D0019F4CF /* circular.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = circular.cpp; sourceTree = "<group>"; };
+		084B9E601F70418D0019F4CF /* circular_simd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = circular_simd.h; sourceTree = "<group>"; };
+		084B9E611F70418D0019F4CF /* circular_simd.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = circular_simd.cpp; sourceTree = "<group>"; };
+		084B9E6A1F7044070019F4CF /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		084D4F801F7470ED0019F4CE /* vstxsynth_programs.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = vstxsynth_programs.cpp; sourceTree = "<group>"; };
+		084D4F811F7470ED0019F4CE /* vstxsynth_programs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vstxsynth_programs.h; sourceTree = "<group>"; };
+		08DD705B1F6FB6F80026957C /* editor.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = editor.mm; sourceTree = "<group>"; };
+		08DD705C1F6FB6F80026957C /* editor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = editor.h; sourceTree = "<group>"; };
+		08F4238A1F6F4A4E00652E1A /* VSTViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = VSTViewController.xib; sourceTree = "<group>"; };
+		08F4238C1F6F4ADD00652E1A /* VK-1 Viking Synthesizer-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "VK-1 Viking Synthesizer-Bridging-Header.h"; sourceTree = "<group>"; };
+		08F4238D1F6F4ADE00652E1A /* VSTViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VSTViewController.swift; sourceTree = "<group>"; };
+		08F4238F1F6F4B1F00652E1A /* 3freq-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "3freq-filmstrip.png"; path = "Images/3freq-filmstrip.png"; sourceTree = "<group>"; };
+		08F423901F6F4B1F00652E1A /* 3freq-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "3freq-filmstrip@2x.png"; path = "Images/3freq-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423911F6F4B1F00652E1A /* 3kbcont-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "3kbcont-filmstrip.png"; path = "Images/3kbcont-filmstrip.png"; sourceTree = "<group>"; };
+		08F423921F6F4B1F00652E1A /* 3kbcont-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "3kbcont-filmstrip@2x.png"; path = "Images/3kbcont-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423931F6F4B1F00652E1A /* 12sync-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "12sync-filmstrip.png"; path = "Images/12sync-filmstrip.png"; sourceTree = "<group>"; };
+		08F423941F6F4B1F00652E1A /* 12sync-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "12sync-filmstrip@2x.png"; path = "Images/12sync-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423951F6F4B1F00652E1A /* 31fm-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "31fm-filmstrip.png"; path = "Images/31fm-filmstrip.png"; sourceTree = "<group>"; };
+		08F423961F6F4B1F00652E1A /* 31fm-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "31fm-filmstrip@2x.png"; path = "Images/31fm-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423A31F6F4B1F00652E1A /* env_filt_a-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_a-filmstrip.png"; path = "Images/env_filt_a-filmstrip.png"; sourceTree = "<group>"; };
+		08F423A41F6F4B1F00652E1A /* env_filt_a-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_a-filmstrip@2x.png"; path = "Images/env_filt_a-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423A51F6F4B1F00652E1A /* env_filt_amo-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_amo-filmstrip.png"; path = "Images/env_filt_amo-filmstrip.png"; sourceTree = "<group>"; };
+		08F423A61F6F4B1F00652E1A /* env_filt_amo-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_amo-filmstrip@2x.png"; path = "Images/env_filt_amo-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423A71F6F4B1F00652E1A /* env_filt_d-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_d-filmstrip.png"; path = "Images/env_filt_d-filmstrip.png"; sourceTree = "<group>"; };
+		08F423A81F6F4B1F00652E1A /* env_filt_d-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_d-filmstrip@2x.png"; path = "Images/env_filt_d-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423A91F6F4B1F00652E1A /* env_filt_r-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_r-filmstrip.png"; path = "Images/env_filt_r-filmstrip.png"; sourceTree = "<group>"; };
+		08F423AA1F6F4B1F00652E1A /* env_filt_r-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_r-filmstrip@2x.png"; path = "Images/env_filt_r-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423AB1F6F4B1F00652E1A /* env_filt_s-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_s-filmstrip.png"; path = "Images/env_filt_s-filmstrip.png"; sourceTree = "<group>"; };
+		08F423AC1F6F4B1F00652E1A /* env_filt_s-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_filt_s-filmstrip@2x.png"; path = "Images/env_filt_s-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423AD1F6F4B1F00652E1A /* env_vol_a-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_a-filmstrip.png"; path = "Images/env_vol_a-filmstrip.png"; sourceTree = "<group>"; };
+		08F423AE1F6F4B1F00652E1A /* env_vol_a-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_a-filmstrip@2x.png"; path = "Images/env_vol_a-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423AF1F6F4B1F00652E1A /* env_vol_d-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_d-filmstrip.png"; path = "Images/env_vol_d-filmstrip.png"; sourceTree = "<group>"; };
+		08F423B01F6F4B1F00652E1A /* env_vol_d-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_d-filmstrip@2x.png"; path = "Images/env_vol_d-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423B11F6F4B1F00652E1A /* env_vol_r-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_r-filmstrip.png"; path = "Images/env_vol_r-filmstrip.png"; sourceTree = "<group>"; };
+		08F423B21F6F4B1F00652E1A /* env_vol_r-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_r-filmstrip@2x.png"; path = "Images/env_vol_r-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423B31F6F4B1F00652E1A /* env_vol_s-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_s-filmstrip.png"; path = "Images/env_vol_s-filmstrip.png"; sourceTree = "<group>"; };
+		08F423B41F6F4B1F00652E1A /* env_vol_s-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "env_vol_s-filmstrip@2x.png"; path = "Images/env_vol_s-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423B51F6F4B1F00652E1A /* filter_cutoff-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_cutoff-filmstrip.png"; path = "Images/filter_cutoff-filmstrip.png"; sourceTree = "<group>"; };
+		08F423B61F6F4B1F00652E1A /* filter_cutoff-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_cutoff-filmstrip@2x.png"; path = "Images/filter_cutoff-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423B71F6F4B1F00652E1A /* filter_kba-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_kba-filmstrip.png"; path = "Images/filter_kba-filmstrip.png"; sourceTree = "<group>"; };
+		08F423B81F6F4B1F00652E1A /* filter_kba-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_kba-filmstrip@2x.png"; path = "Images/filter_kba-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423B91F6F4B1F00652E1A /* filter_mode_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_mode_swi-filmstrip.png"; path = "Images/filter_mode_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F423BA1F6F4B1F00652E1A /* filter_mode_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_mode_swi-filmstrip@2x.png"; path = "Images/filter_mode_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423BB1F6F4B1F00652E1A /* filter_resonance-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_resonance-filmstrip.png"; path = "Images/filter_resonance-filmstrip.png"; sourceTree = "<group>"; };
+		08F423BC1F6F4B1F00652E1A /* filter_resonance-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_resonance-filmstrip@2x.png"; path = "Images/filter_resonance-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423BD1F6F4B1F00652E1A /* filter_spacing-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_spacing-filmstrip.png"; path = "Images/filter_spacing-filmstrip.png"; sourceTree = "<group>"; };
+		08F423BE1F6F4B1F00652E1A /* filter_spacing-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "filter_spacing-filmstrip@2x.png"; path = "Images/filter_spacing-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423BF1F6F4B1F00652E1A /* finetune-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "finetune-filmstrip.png"; path = "Images/finetune-filmstrip.png"; sourceTree = "<group>"; };
+		08F423C01F6F4B1F00652E1A /* finetune-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "finetune-filmstrip@2x.png"; path = "Images/finetune-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423C11F6F4B1F00652E1A /* gliderate-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "gliderate-filmstrip.png"; path = "Images/gliderate-filmstrip.png"; sourceTree = "<group>"; };
+		08F423C21F6F4B1F00652E1A /* gliderate-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "gliderate-filmstrip@2x.png"; path = "Images/gliderate-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423C51F6F4B1F00652E1A /* lfo_rate-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "lfo_rate-filmstrip.png"; path = "Images/lfo_rate-filmstrip.png"; sourceTree = "<group>"; };
+		08F423C61F6F4B1F00652E1A /* lfo_rate-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "lfo_rate-filmstrip@2x.png"; path = "Images/lfo_rate-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423C71F6F4B1F00652E1A /* lfo_sync-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "lfo_sync-filmstrip.png"; path = "Images/lfo_sync-filmstrip.png"; sourceTree = "<group>"; };
+		08F423C81F6F4B1F00652E1A /* lfo_sync-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "lfo_sync-filmstrip@2x.png"; path = "Images/lfo_sync-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423C91F6F4B1F00652E1A /* mix_noise_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_noise_swi-filmstrip.png"; path = "Images/mix_noise_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F423CA1F6F4B1F00652E1A /* mix_noise_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_noise_swi-filmstrip@2x.png"; path = "Images/mix_noise_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423CB1F6F4B1F00652E1A /* mix_osc1_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_osc1_swi-filmstrip.png"; path = "Images/mix_osc1_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F423CC1F6F4B1F00652E1A /* mix_osc1_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_osc1_swi-filmstrip@2x.png"; path = "Images/mix_osc1_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423CD1F6F4B1F00652E1A /* mix_osc2_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_osc2_swi-filmstrip.png"; path = "Images/mix_osc2_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F423CE1F6F4B1F00652E1A /* mix_osc2_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_osc2_swi-filmstrip@2x.png"; path = "Images/mix_osc2_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423CF1F6F4B1F00652E1A /* mix_osc3_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_osc3_swi-filmstrip.png"; path = "Images/mix_osc3_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F423D01F6F4B1F00652E1A /* mix_osc3_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mix_osc3_swi-filmstrip@2x.png"; path = "Images/mix_osc3_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423D11F6F4B1F00652E1A /* mixer_osc1-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mixer_osc1-filmstrip.png"; path = "Images/mixer_osc1-filmstrip.png"; sourceTree = "<group>"; };
+		08F423D21F6F4B1F00652E1A /* mixer_osc1-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mixer_osc1-filmstrip@2x.png"; path = "Images/mixer_osc1-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423D31F6F4B1F00652E1A /* mixer_osc2-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mixer_osc2-filmstrip.png"; path = "Images/mixer_osc2-filmstrip.png"; sourceTree = "<group>"; };
+		08F423D41F6F4B1F00652E1A /* mixer_osc2-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mixer_osc2-filmstrip@2x.png"; path = "Images/mixer_osc2-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423D51F6F4B1F00652E1A /* mixer_osc3-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mixer_osc3-filmstrip.png"; path = "Images/mixer_osc3-filmstrip.png"; sourceTree = "<group>"; };
+		08F423D61F6F4B1F00652E1A /* mixer_osc3-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mixer_osc3-filmstrip@2x.png"; path = "Images/mixer_osc3-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423D71F6F4B1F00652E1A /* modbus_mw_amount-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_amount-filmstrip.png"; path = "Images/modbus_mw_amount-filmstrip.png"; sourceTree = "<group>"; };
+		08F423D81F6F4B1F00652E1A /* modbus_mw_amount-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_amount-filmstrip@2x.png"; path = "Images/modbus_mw_amount-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423D91F6F4B1F00652E1A /* modbus_mw_dest-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_dest-filmstrip.png"; path = "Images/modbus_mw_dest-filmstrip.png"; sourceTree = "<group>"; };
+		08F423DA1F6F4B1F00652E1A /* modbus_mw_dest-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_dest-filmstrip@2x.png"; path = "Images/modbus_mw_dest-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423DB1F6F4B1F00652E1A /* modbus_mw_shap-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_shap-filmstrip.png"; path = "Images/modbus_mw_shap-filmstrip.png"; sourceTree = "<group>"; };
+		08F423DC1F6F4B1F00652E1A /* modbus_mw_shap-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_shap-filmstrip@2x.png"; path = "Images/modbus_mw_shap-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423DD1F6F4B1F00652E1A /* modbus_mw_sour-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_sour-filmstrip.png"; path = "Images/modbus_mw_sour-filmstrip.png"; sourceTree = "<group>"; };
+		08F423DE1F6F4B1F00652E1A /* modbus_mw_sour-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_mw_sour-filmstrip@2x.png"; path = "Images/modbus_mw_sour-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423DF1F6F4B1F00652E1A /* modbus_on_amount-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_amount-filmstrip.png"; path = "Images/modbus_on_amount-filmstrip.png"; sourceTree = "<group>"; };
+		08F423E01F6F4B1F00652E1A /* modbus_on_amount-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_amount-filmstrip@2x.png"; path = "Images/modbus_on_amount-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423E11F6F4B1F00652E1A /* modbus_on_dest-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_dest-filmstrip.png"; path = "Images/modbus_on_dest-filmstrip.png"; sourceTree = "<group>"; };
+		08F423E21F6F4B1F00652E1A /* modbus_on_dest-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_dest-filmstrip@2x.png"; path = "Images/modbus_on_dest-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423E31F6F4B1F00652E1A /* modbus_on_shap-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_shap-filmstrip.png"; path = "Images/modbus_on_shap-filmstrip.png"; sourceTree = "<group>"; };
+		08F423E41F6F4B1F00652E1A /* modbus_on_shap-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_shap-filmstrip@2x.png"; path = "Images/modbus_on_shap-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423E51F6F4B1F00652E1A /* modbus_on_sour-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_sour-filmstrip.png"; path = "Images/modbus_on_sour-filmstrip.png"; sourceTree = "<group>"; };
+		08F423E61F6F4B1F00652E1A /* modbus_on_sour-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "modbus_on_sour-filmstrip@2x.png"; path = "Images/modbus_on_sour-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423E71F6F4B1F00652E1A /* noise-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "noise-filmstrip.png"; path = "Images/noise-filmstrip.png"; sourceTree = "<group>"; };
+		08F423E81F6F4B1F00652E1A /* noise-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "noise-filmstrip@2x.png"; path = "Images/noise-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423E91F6F4B1F00652E1A /* osc1_oct-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc1_oct-filmstrip.png"; path = "Images/osc1_oct-filmstrip.png"; sourceTree = "<group>"; };
+		08F423EA1F6F4B1F00652E1A /* osc1_oct-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc1_oct-filmstrip@2x.png"; path = "Images/osc1_oct-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423EB1F6F4B1F00652E1A /* osc1_wave-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc1_wave-filmstrip.png"; path = "Images/osc1_wave-filmstrip.png"; sourceTree = "<group>"; };
+		08F423EC1F6F4B1F00652E1A /* osc1_wave-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc1_wave-filmstrip@2x.png"; path = "Images/osc1_wave-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423ED1F6F4B1F00652E1A /* osc2_freq-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc2_freq-filmstrip.png"; path = "Images/osc2_freq-filmstrip.png"; sourceTree = "<group>"; };
+		08F423EE1F6F4B1F00652E1A /* osc2_freq-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc2_freq-filmstrip@2x.png"; path = "Images/osc2_freq-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423EF1F6F4B1F00652E1A /* osc2_oct-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc2_oct-filmstrip.png"; path = "Images/osc2_oct-filmstrip.png"; sourceTree = "<group>"; };
+		08F423F01F6F4B1F00652E1A /* osc2_oct-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc2_oct-filmstrip@2x.png"; path = "Images/osc2_oct-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423F11F6F4B1F00652E1A /* osc2_wave-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc2_wave-filmstrip.png"; path = "Images/osc2_wave-filmstrip.png"; sourceTree = "<group>"; };
+		08F423F21F6F4B1F00652E1A /* osc2_wave-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc2_wave-filmstrip@2x.png"; path = "Images/osc2_wave-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423F31F6F4B1F00652E1A /* osc3_freq-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc3_freq-filmstrip.png"; path = "Images/osc3_freq-filmstrip.png"; sourceTree = "<group>"; };
+		08F423F41F6F4B1F00652E1A /* osc3_freq-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc3_freq-filmstrip@2x.png"; path = "Images/osc3_freq-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423F51F6F4B1F00652E1A /* osc3_oct-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc3_oct-filmstrip.png"; path = "Images/osc3_oct-filmstrip.png"; sourceTree = "<group>"; };
+		08F423F61F6F4B1F00652E1A /* osc3_oct-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc3_oct-filmstrip@2x.png"; path = "Images/osc3_oct-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423F71F6F4B1F00652E1A /* osc3_wave-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc3_wave-filmstrip.png"; path = "Images/osc3_wave-filmstrip.png"; sourceTree = "<group>"; };
+		08F423F81F6F4B1F00652E1A /* osc3_wave-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "osc3_wave-filmstrip@2x.png"; path = "Images/osc3_wave-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423F91F6F4B1F00652E1A /* panel.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = panel.png; path = Images/panel.png; sourceTree = "<group>"; };
+		08F423FA1F6F4B1F00652E1A /* panel@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "panel@2x.png"; path = "Images/panel@2x.png"; sourceTree = "<group>"; };
+		08F423FB1F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "prog_os2_mode_swi-filmstrip.png"; path = "Images/prog_os2_mode_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F423FC1F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "prog_os2_mode_swi-filmstrip@2x.png"; path = "Images/prog_os2_mode_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423FD1F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "prog_os3_mode_swi-filmstrip.png"; path = "Images/prog_os3_mode_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F423FE1F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "prog_os3_mode_swi-filmstrip@2x.png"; path = "Images/prog_os3_mode_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F423FF1F6F4B1F00652E1A /* prog_rel_swi-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "prog_rel_swi-filmstrip.png"; path = "Images/prog_rel_swi-filmstrip.png"; sourceTree = "<group>"; };
+		08F424001F6F4B1F00652E1A /* prog_rel_swi-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "prog_rel_swi-filmstrip@2x.png"; path = "Images/prog_rel_swi-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F424011F6F4B1F00652E1A /* volume-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "volume-filmstrip.png"; path = "Images/volume-filmstrip.png"; sourceTree = "<group>"; };
+		08F424021F6F4B1F00652E1A /* volume-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "volume-filmstrip@2x.png"; path = "Images/volume-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F424031F6F4B1F00652E1A /* wheel_mod-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "wheel_mod-filmstrip.png"; path = "Images/wheel_mod-filmstrip.png"; sourceTree = "<group>"; };
+		08F424041F6F4B1F00652E1A /* wheel_mod-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "wheel_mod-filmstrip@2x.png"; path = "Images/wheel_mod-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F424051F6F4B1F00652E1A /* wheel_pitch-filmstrip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "wheel_pitch-filmstrip.png"; path = "Images/wheel_pitch-filmstrip.png"; sourceTree = "<group>"; };
+		08F424061F6F4B1F00652E1A /* wheel_pitch-filmstrip@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "wheel_pitch-filmstrip@2x.png"; path = "Images/wheel_pitch-filmstrip@2x.png"; sourceTree = "<group>"; };
+		08F424801F6F4BA100652E1A /* Knob.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Knob.swift; sourceTree = "<group>"; };
+		08F424811F6F4BA100652E1A /* Knob.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Knob.xib; sourceTree = "<group>"; };
+		08F424831F6F4BA100652E1A /* MainView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		08F424841F6F4BA100652E1A /* Popup.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Popup.swift; sourceTree = "<group>"; };
+		08F424851F6F4BA100652E1A /* Popup.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = Popup.xib; sourceTree = "<group>"; };
+		49B0BFAC2CA860EE00C675AF /* aeffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = aeffect.h; path = pluginterfaces/vst2.x/aeffect.h; sourceTree = "<group>"; };
+		49B0BFAD2CA860EE00C675AF /* aeffectx.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = aeffectx.h; path = pluginterfaces/vst2.x/aeffectx.h; sourceTree = "<group>"; };
+		49B0BFAE2CA860EE00C675AF /* vstfxstore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = vstfxstore.h; path = pluginterfaces/vst2.x/vstfxstore.h; sourceTree = "<group>"; };
+		49B0BFAF2CA8610600C675AF /* aeffeditor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = aeffeditor.h; path = public.sdk/source/vst2.x/aeffeditor.h; sourceTree = "<group>"; };
+		49B0BFB02CA8610600C675AF /* audioeffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = audioeffect.h; path = public.sdk/source/vst2.x/audioeffect.h; sourceTree = "<group>"; };
+		49B0BFB12CA8610600C675AF /* audioeffect.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = audioeffect.cpp; path = public.sdk/source/vst2.x/audioeffect.cpp; sourceTree = "<group>"; };
+		49B0BFB22CA8610600C675AF /* audioeffectx.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = audioeffectx.h; path = public.sdk/source/vst2.x/audioeffectx.h; sourceTree = "<group>"; };
+		49B0BFB32CA8610600C675AF /* audioeffectx.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = audioeffectx.cpp; path = public.sdk/source/vst2.x/audioeffectx.cpp; sourceTree = "<group>"; };
+		49B0BFB42CA8610600C675AF /* vstplugmain.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = vstplugmain.cpp; path = public.sdk/source/vst2.x/vstplugmain.cpp; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		08128D521F6F3B3300E769A4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				084B9E6B1F7044070019F4CF /* Accelerate.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08128D4A1F6F3B1D00E769A4 = {
+			isa = PBXGroup;
+			children = (
+				49D5F0000000000000000001 /* VK1 DSP */,
+				49D6F5382770E72D00AC2D6E /* VST2_SDK */,
+				08128D571F6F3B3300E769A4 /* VK-1 Viking Synthesizer */,
+				08128D561F6F3B3300E769A4 /* Products */,
+				084B9E691F7044070019F4CF /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		08128D561F6F3B3300E769A4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				08128D551F6F3B3300E769A4 /* VK-1 Viking Synthesizer.vst */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		08128D571F6F3B3300E769A4 /* VK-1 Viking Synthesizer */ = {
+			isa = PBXGroup;
+			children = (
+				08F4238A1F6F4A4E00652E1A /* VSTViewController.xib */,
+				08F4238D1F6F4ADE00652E1A /* VSTViewController.swift */,
+				081B47861FBA406200893CA2 /* PresetList.swift */,
+				08F424801F6F4BA100652E1A /* Knob.swift */,
+				08F424811F6F4BA100652E1A /* Knob.xib */,
+				08F424831F6F4BA100652E1A /* MainView.swift */,
+				08F424841F6F4BA100652E1A /* Popup.swift */,
+				08F424851F6F4BA100652E1A /* Popup.xib */,
+				08DD705C1F6FB6F80026957C /* editor.h */,
+				08DD705B1F6FB6F80026957C /* editor.mm */,
+				084B9E441F702F530019F4CF /* bridge.h */,
+				084B9E451F702F530019F4CF /* bridge.mm */,
+				08128D5C1F6F3B8400E769A4 /* gmnames.h */,
+				08128D5E1F6F3B8400E769A4 /* vstxsynth.h */,
+				08128D5D1F6F3B8400E769A4 /* vstxsynth.cpp */,
+				084D4F811F7470ED0019F4CE /* vstxsynth_programs.h */,
+				084D4F801F7470ED0019F4CE /* vstxsynth_programs.cpp */,
+				08128D5F1F6F3B8400E769A4 /* vstxsynth_process.cpp */,
+				08128D581F6F3B3300E769A4 /* Info.plist */,
+				08F4238C1F6F4ADD00652E1A /* VK-1 Viking Synthesizer-Bridging-Header.h */,
+				08F4247F1F6F4B2E00652E1A /* Images */,
+			);
+			path = "VK-1 Viking Synthesizer";
+			sourceTree = "<group>";
+		};
+		49D5F0000000000000000001 /* VK1 DSP */ = {
+			isa = PBXGroup;
+			children = (
+				084B9E4C1F70418D0019F4CF /* wavetables.h */,
+				084B9E4D1F70418D0019F4CF /* wavetables.cpp */,
+				084B9E4E1F70418D0019F4CF /* tanh.h */,
+				084B9E4F1F70418D0019F4CF /* simd.h */,
+				084B9E501F70418D0019F4CF /* resample_simd.h */,
+				084B9E511F70418D0019F4CF /* resample_simd.cpp */,
+				084B9E521F70418D0019F4CF /* properties.h */,
+				084B9E531F70418D0019F4CF /* oversample.h */,
+				084B9E541F70418D0019F4CF /* oversample_simd.h */,
+				084B9E551F70418D0019F4CF /* outputs.h */,
+				084B9E561F70418D0019F4CF /* oscillators.h */,
+				084B9E571F70418D0019F4CF /* oscillators.cpp */,
+				084B9E581F70418D0019F4CF /* oscillator_table.h */,
+				084B9E591F70418D0019F4CF /* JukeboxTypes.h */,
+				084B9E5A1F70418D0019F4CF /* envelope.h */,
+				084B9E5B1F70418D0019F4CF /* envelope.cpp */,
+				084B9E5C1F70418D0019F4CF /* dsp.h */,
+				084B9E5D1F70418D0019F4CF /* dsp.cpp */,
+				084B9E5E1F70418D0019F4CF /* circular.h */,
+				084B9E5F1F70418D0019F4CF /* circular.cpp */,
+				084B9E601F70418D0019F4CF /* circular_simd.h */,
+				084B9E611F70418D0019F4CF /* circular_simd.cpp */,
+			);
+			name = "VK1 DSP";
+			path = ../dsp;
+			sourceTree = "<group>";
+		};
+		084B9E691F7044070019F4CF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				084B9E6A1F7044070019F4CF /* Accelerate.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		08F4247F1F6F4B2E00652E1A /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				082939E11FBCC23900E522A6 /* led_on.png */,
+				082939E21FBCC23900E522A6 /* led_on@2x.png */,
+				082939CC1FBCC1F600E522A6 /* arrow_down_normal.png */,
+				082939C71FBCC1F500E522A6 /* arrow_down_normal@2x.png */,
+				082939CB1FBCC1F500E522A6 /* arrow_down_pressed.png */,
+				082939C11FBCC1F400E522A6 /* arrow_down_pressed@2x.png */,
+				082939C31FBCC1F400E522A6 /* arrow_up_normal.png */,
+				082939D01FBCC1F600E522A6 /* arrow_up_normal@2x.png */,
+				082939CD1FBCC1F600E522A6 /* arrow_up_pressed.png */,
+				082939C81FBCC1F500E522A6 /* arrow_up_pressed@2x.png */,
+				082939C41FBCC1F400E522A6 /* browse_normal.png */,
+				082939C51FBCC1F500E522A6 /* browse_normal@2x.png */,
+				082939C91FBCC1F500E522A6 /* browse_pressed.png */,
+				082939CE1FBCC1F600E522A6 /* browse_pressed@2x.png */,
+				082939C61FBCC1F500E522A6 /* save_normal.png */,
+				082939C21FBCC1F400E522A6 /* save_normal@2x.png */,
+				082939CA1FBCC1F500E522A6 /* save_pressed.png */,
+				082939CF1FBCC1F600E522A6 /* save_pressed@2x.png */,
+				08F4238F1F6F4B1F00652E1A /* 3freq-filmstrip.png */,
+				08F423901F6F4B1F00652E1A /* 3freq-filmstrip@2x.png */,
+				08F423911F6F4B1F00652E1A /* 3kbcont-filmstrip.png */,
+				08F423921F6F4B1F00652E1A /* 3kbcont-filmstrip@2x.png */,
+				08F423931F6F4B1F00652E1A /* 12sync-filmstrip.png */,
+				08F423941F6F4B1F00652E1A /* 12sync-filmstrip@2x.png */,
+				08F423951F6F4B1F00652E1A /* 31fm-filmstrip.png */,
+				08F423961F6F4B1F00652E1A /* 31fm-filmstrip@2x.png */,
+				08F423A31F6F4B1F00652E1A /* env_filt_a-filmstrip.png */,
+				08F423A41F6F4B1F00652E1A /* env_filt_a-filmstrip@2x.png */,
+				08F423A51F6F4B1F00652E1A /* env_filt_amo-filmstrip.png */,
+				08F423A61F6F4B1F00652E1A /* env_filt_amo-filmstrip@2x.png */,
+				08F423A71F6F4B1F00652E1A /* env_filt_d-filmstrip.png */,
+				08F423A81F6F4B1F00652E1A /* env_filt_d-filmstrip@2x.png */,
+				08F423A91F6F4B1F00652E1A /* env_filt_r-filmstrip.png */,
+				08F423AA1F6F4B1F00652E1A /* env_filt_r-filmstrip@2x.png */,
+				08F423AB1F6F4B1F00652E1A /* env_filt_s-filmstrip.png */,
+				08F423AC1F6F4B1F00652E1A /* env_filt_s-filmstrip@2x.png */,
+				08F423AD1F6F4B1F00652E1A /* env_vol_a-filmstrip.png */,
+				08F423AE1F6F4B1F00652E1A /* env_vol_a-filmstrip@2x.png */,
+				08F423AF1F6F4B1F00652E1A /* env_vol_d-filmstrip.png */,
+				08F423B01F6F4B1F00652E1A /* env_vol_d-filmstrip@2x.png */,
+				08F423B11F6F4B1F00652E1A /* env_vol_r-filmstrip.png */,
+				08F423B21F6F4B1F00652E1A /* env_vol_r-filmstrip@2x.png */,
+				08F423B31F6F4B1F00652E1A /* env_vol_s-filmstrip.png */,
+				08F423B41F6F4B1F00652E1A /* env_vol_s-filmstrip@2x.png */,
+				08F423B51F6F4B1F00652E1A /* filter_cutoff-filmstrip.png */,
+				08F423B61F6F4B1F00652E1A /* filter_cutoff-filmstrip@2x.png */,
+				08F423B71F6F4B1F00652E1A /* filter_kba-filmstrip.png */,
+				08F423B81F6F4B1F00652E1A /* filter_kba-filmstrip@2x.png */,
+				08F423B91F6F4B1F00652E1A /* filter_mode_swi-filmstrip.png */,
+				08F423BA1F6F4B1F00652E1A /* filter_mode_swi-filmstrip@2x.png */,
+				08F423BB1F6F4B1F00652E1A /* filter_resonance-filmstrip.png */,
+				08F423BC1F6F4B1F00652E1A /* filter_resonance-filmstrip@2x.png */,
+				08F423BD1F6F4B1F00652E1A /* filter_spacing-filmstrip.png */,
+				08F423BE1F6F4B1F00652E1A /* filter_spacing-filmstrip@2x.png */,
+				08F423BF1F6F4B1F00652E1A /* finetune-filmstrip.png */,
+				08F423C01F6F4B1F00652E1A /* finetune-filmstrip@2x.png */,
+				08F423C11F6F4B1F00652E1A /* gliderate-filmstrip.png */,
+				08F423C21F6F4B1F00652E1A /* gliderate-filmstrip@2x.png */,
+				08F423C51F6F4B1F00652E1A /* lfo_rate-filmstrip.png */,
+				08F423C61F6F4B1F00652E1A /* lfo_rate-filmstrip@2x.png */,
+				08F423C71F6F4B1F00652E1A /* lfo_sync-filmstrip.png */,
+				08F423C81F6F4B1F00652E1A /* lfo_sync-filmstrip@2x.png */,
+				08F423C91F6F4B1F00652E1A /* mix_noise_swi-filmstrip.png */,
+				08F423CA1F6F4B1F00652E1A /* mix_noise_swi-filmstrip@2x.png */,
+				08F423CB1F6F4B1F00652E1A /* mix_osc1_swi-filmstrip.png */,
+				08F423CC1F6F4B1F00652E1A /* mix_osc1_swi-filmstrip@2x.png */,
+				08F423CD1F6F4B1F00652E1A /* mix_osc2_swi-filmstrip.png */,
+				08F423CE1F6F4B1F00652E1A /* mix_osc2_swi-filmstrip@2x.png */,
+				08F423CF1F6F4B1F00652E1A /* mix_osc3_swi-filmstrip.png */,
+				08F423D01F6F4B1F00652E1A /* mix_osc3_swi-filmstrip@2x.png */,
+				08F423D11F6F4B1F00652E1A /* mixer_osc1-filmstrip.png */,
+				08F423D21F6F4B1F00652E1A /* mixer_osc1-filmstrip@2x.png */,
+				08F423D31F6F4B1F00652E1A /* mixer_osc2-filmstrip.png */,
+				08F423D41F6F4B1F00652E1A /* mixer_osc2-filmstrip@2x.png */,
+				08F423D51F6F4B1F00652E1A /* mixer_osc3-filmstrip.png */,
+				08F423D61F6F4B1F00652E1A /* mixer_osc3-filmstrip@2x.png */,
+				08F423D71F6F4B1F00652E1A /* modbus_mw_amount-filmstrip.png */,
+				08F423D81F6F4B1F00652E1A /* modbus_mw_amount-filmstrip@2x.png */,
+				08F423D91F6F4B1F00652E1A /* modbus_mw_dest-filmstrip.png */,
+				08F423DA1F6F4B1F00652E1A /* modbus_mw_dest-filmstrip@2x.png */,
+				08F423DB1F6F4B1F00652E1A /* modbus_mw_shap-filmstrip.png */,
+				08F423DC1F6F4B1F00652E1A /* modbus_mw_shap-filmstrip@2x.png */,
+				08F423DD1F6F4B1F00652E1A /* modbus_mw_sour-filmstrip.png */,
+				08F423DE1F6F4B1F00652E1A /* modbus_mw_sour-filmstrip@2x.png */,
+				08F423DF1F6F4B1F00652E1A /* modbus_on_amount-filmstrip.png */,
+				08F423E01F6F4B1F00652E1A /* modbus_on_amount-filmstrip@2x.png */,
+				08F423E11F6F4B1F00652E1A /* modbus_on_dest-filmstrip.png */,
+				08F423E21F6F4B1F00652E1A /* modbus_on_dest-filmstrip@2x.png */,
+				08F423E31F6F4B1F00652E1A /* modbus_on_shap-filmstrip.png */,
+				08F423E41F6F4B1F00652E1A /* modbus_on_shap-filmstrip@2x.png */,
+				08F423E51F6F4B1F00652E1A /* modbus_on_sour-filmstrip.png */,
+				08F423E61F6F4B1F00652E1A /* modbus_on_sour-filmstrip@2x.png */,
+				08F423E71F6F4B1F00652E1A /* noise-filmstrip.png */,
+				08F423E81F6F4B1F00652E1A /* noise-filmstrip@2x.png */,
+				08F423E91F6F4B1F00652E1A /* osc1_oct-filmstrip.png */,
+				08F423EA1F6F4B1F00652E1A /* osc1_oct-filmstrip@2x.png */,
+				08F423EB1F6F4B1F00652E1A /* osc1_wave-filmstrip.png */,
+				08F423EC1F6F4B1F00652E1A /* osc1_wave-filmstrip@2x.png */,
+				08F423ED1F6F4B1F00652E1A /* osc2_freq-filmstrip.png */,
+				08F423EE1F6F4B1F00652E1A /* osc2_freq-filmstrip@2x.png */,
+				08F423EF1F6F4B1F00652E1A /* osc2_oct-filmstrip.png */,
+				08F423F01F6F4B1F00652E1A /* osc2_oct-filmstrip@2x.png */,
+				08F423F11F6F4B1F00652E1A /* osc2_wave-filmstrip.png */,
+				08F423F21F6F4B1F00652E1A /* osc2_wave-filmstrip@2x.png */,
+				08F423F31F6F4B1F00652E1A /* osc3_freq-filmstrip.png */,
+				08F423F41F6F4B1F00652E1A /* osc3_freq-filmstrip@2x.png */,
+				08F423F51F6F4B1F00652E1A /* osc3_oct-filmstrip.png */,
+				08F423F61F6F4B1F00652E1A /* osc3_oct-filmstrip@2x.png */,
+				08F423F71F6F4B1F00652E1A /* osc3_wave-filmstrip.png */,
+				08F423F81F6F4B1F00652E1A /* osc3_wave-filmstrip@2x.png */,
+				08F423F91F6F4B1F00652E1A /* panel.png */,
+				08F423FA1F6F4B1F00652E1A /* panel@2x.png */,
+				08F423FB1F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip.png */,
+				08F423FC1F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip@2x.png */,
+				08F423FD1F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip.png */,
+				08F423FE1F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip@2x.png */,
+				08F423FF1F6F4B1F00652E1A /* prog_rel_swi-filmstrip.png */,
+				08F424001F6F4B1F00652E1A /* prog_rel_swi-filmstrip@2x.png */,
+				08F424011F6F4B1F00652E1A /* volume-filmstrip.png */,
+				08F424021F6F4B1F00652E1A /* volume-filmstrip@2x.png */,
+				08F424031F6F4B1F00652E1A /* wheel_mod-filmstrip.png */,
+				08F424041F6F4B1F00652E1A /* wheel_mod-filmstrip@2x.png */,
+				08F424051F6F4B1F00652E1A /* wheel_pitch-filmstrip.png */,
+				08F424061F6F4B1F00652E1A /* wheel_pitch-filmstrip@2x.png */,
+			);
+			name = Images;
+			sourceTree = "<group>";
+		};
+		49D6F5382770E72D00AC2D6E /* VST2_SDK */ = {
+			isa = PBXGroup;
+			children = (
+				49B0BFAC2CA860EE00C675AF /* aeffect.h */,
+				49B0BFAD2CA860EE00C675AF /* aeffectx.h */,
+				49B0BFAE2CA860EE00C675AF /* vstfxstore.h */,
+				49B0BFAF2CA8610600C675AF /* aeffeditor.h */,
+				49B0BFB02CA8610600C675AF /* audioeffect.h */,
+				49B0BFB12CA8610600C675AF /* audioeffect.cpp */,
+				49B0BFB22CA8610600C675AF /* audioeffectx.h */,
+				49B0BFB32CA8610600C675AF /* audioeffectx.cpp */,
+				49B0BFB42CA8610600C675AF /* vstplugmain.cpp */,
+			);
+			name = VST2_SDK;
+			path = ../../../VST2_SDK;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08128D541F6F3B3300E769A4 /* VK-1 Viking Synthesizer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08128D591F6F3B3300E769A4 /* Build configuration list for PBXNativeTarget "VK-1 Viking Synthesizer" */;
+			buildPhases = (
+				08128D511F6F3B3300E769A4 /* Sources */,
+				08128D521F6F3B3300E769A4 /* Frameworks */,
+				08128D531F6F3B3300E769A4 /* Resources */,
+				08128D6F1F6F3C4A00E769A4 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "VK-1 Viking Synthesizer";
+			productName = "VK-1 Viking Synthesizer";
+			productReference = 08128D551F6F3B3300E769A4 /* VK-1 Viking Synthesizer.vst */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		08128D4B1F6F3B1D00E769A4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					08128D541F6F3B3300E769A4 = {
+						CreatedOnToolsVersion = 8.1;
+						LastSwiftMigration = 1240;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 08128D4E1F6F3B1D00E769A4 /* Build configuration list for PBXProject "macOSVST2Instrument" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 08128D4A1F6F3B1D00E769A4;
+			productRefGroup = 08128D561F6F3B3300E769A4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				08128D541F6F3B3300E769A4 /* VK-1 Viking Synthesizer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		08128D531F6F3B3300E769A4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08F424681F6F4B1F00652E1A /* osc2_oct-filmstrip@2x.png in Resources */,
+				082939D81FBCC1F600E522A6 /* arrow_up_pressed@2x.png in Resources */,
+				08F4243E1F6F4B1F00652E1A /* lfo_rate-filmstrip@2x.png in Resources */,
+				08F4241C1F6F4B1F00652E1A /* env_filt_a-filmstrip@2x.png in Resources */,
+				082939DA1FBCC1F600E522A6 /* save_pressed.png in Resources */,
+				08F424521F6F4B1F00652E1A /* modbus_mw_dest-filmstrip@2x.png in Resources */,
+				08F424461F6F4B1F00652E1A /* mix_osc2_swi-filmstrip@2x.png in Resources */,
+				08F424271F6F4B1F00652E1A /* env_vol_d-filmstrip.png in Resources */,
+				08F424791F6F4B1F00652E1A /* volume-filmstrip.png in Resources */,
+				08F424661F6F4B1F00652E1A /* osc2_freq-filmstrip@2x.png in Resources */,
+				08F424231F6F4B1F00652E1A /* env_filt_s-filmstrip.png in Resources */,
+				082939E41FBCC23900E522A6 /* led_on@2x.png in Resources */,
+				08F424781F6F4B1F00652E1A /* prog_rel_swi-filmstrip@2x.png in Resources */,
+				08F4246E1F6F4B1F00652E1A /* osc3_oct-filmstrip@2x.png in Resources */,
+				08F424371F6F4B1F00652E1A /* finetune-filmstrip.png in Resources */,
+				082939D61FBCC1F600E522A6 /* save_normal.png in Resources */,
+				08F4247D1F6F4B1F00652E1A /* wheel_pitch-filmstrip.png in Resources */,
+				08F424551F6F4B1F00652E1A /* modbus_mw_sour-filmstrip.png in Resources */,
+				08F424431F6F4B1F00652E1A /* mix_osc1_swi-filmstrip.png in Resources */,
+				08F4240C1F6F4B1F00652E1A /* 12sync-filmstrip@2x.png in Resources */,
+				08F4242B1F6F4B1F00652E1A /* env_vol_s-filmstrip.png in Resources */,
+				08F424731F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip.png in Resources */,
+				08F424301F6F4B1F00652E1A /* filter_kba-filmstrip@2x.png in Resources */,
+				08F424771F6F4B1F00652E1A /* prog_rel_swi-filmstrip.png in Resources */,
+				08F4244D1F6F4B1F00652E1A /* mixer_osc3-filmstrip.png in Resources */,
+				08F424531F6F4B1F00652E1A /* modbus_mw_shap-filmstrip.png in Resources */,
+				08F424071F6F4B1F00652E1A /* 3freq-filmstrip.png in Resources */,
+				08F424691F6F4B1F00652E1A /* osc2_wave-filmstrip.png in Resources */,
+				08F4238B1F6F4A4E00652E1A /* VSTViewController.xib in Resources */,
+				08F424651F6F4B1F00652E1A /* osc2_freq-filmstrip.png in Resources */,
+				08F4245B1F6F4B1F00652E1A /* modbus_on_shap-filmstrip.png in Resources */,
+				08F4247B1F6F4B1F00652E1A /* wheel_mod-filmstrip.png in Resources */,
+				08F4248C1F6F4BA100652E1A /* Popup.xib in Resources */,
+				08F424251F6F4B1F00652E1A /* env_vol_a-filmstrip.png in Resources */,
+				082939D21FBCC1F600E522A6 /* save_normal@2x.png in Resources */,
+				08F424581F6F4B1F00652E1A /* modbus_on_amount-filmstrip@2x.png in Resources */,
+				08F4246F1F6F4B1F00652E1A /* osc3_wave-filmstrip.png in Resources */,
+				08F4244E1F6F4B1F00652E1A /* mixer_osc3-filmstrip@2x.png in Resources */,
+				08F4246C1F6F4B1F00652E1A /* osc3_freq-filmstrip@2x.png in Resources */,
+				08F4245A1F6F4B1F00652E1A /* modbus_on_dest-filmstrip@2x.png in Resources */,
+				08F424491F6F4B1F00652E1A /* mixer_osc1-filmstrip.png in Resources */,
+				08F4240D1F6F4B1F00652E1A /* 31fm-filmstrip.png in Resources */,
+				08F4242A1F6F4B1F00652E1A /* env_vol_r-filmstrip@2x.png in Resources */,
+				08F4247C1F6F4B1F00652E1A /* wheel_mod-filmstrip@2x.png in Resources */,
+				082939E01FBCC1F600E522A6 /* arrow_up_normal@2x.png in Resources */,
+				08F424701F6F4B1F00652E1A /* osc3_wave-filmstrip@2x.png in Resources */,
+				08F424471F6F4B1F00652E1A /* mix_osc3_swi-filmstrip.png in Resources */,
+				08F424751F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip.png in Resources */,
+				08F4243A1F6F4B1F00652E1A /* gliderate-filmstrip@2x.png in Resources */,
+				08F424261F6F4B1F00652E1A /* env_vol_a-filmstrip@2x.png in Resources */,
+				08F4244C1F6F4B1F00652E1A /* mixer_osc2-filmstrip@2x.png in Resources */,
+				08F4244A1F6F4B1F00652E1A /* mixer_osc1-filmstrip@2x.png in Resources */,
+				08F4241B1F6F4B1F00652E1A /* env_filt_a-filmstrip.png in Resources */,
+				08F424671F6F4B1F00652E1A /* osc2_oct-filmstrip.png in Resources */,
+				08F424571F6F4B1F00652E1A /* modbus_on_amount-filmstrip.png in Resources */,
+				08F4241D1F6F4B1F00652E1A /* env_filt_amo-filmstrip.png in Resources */,
+				08F4240E1F6F4B1F00652E1A /* 31fm-filmstrip@2x.png in Resources */,
+				08F424611F6F4B1F00652E1A /* osc1_oct-filmstrip.png in Resources */,
+				08F4241E1F6F4B1F00652E1A /* env_filt_amo-filmstrip@2x.png in Resources */,
+				08F4244F1F6F4B1F00652E1A /* modbus_mw_amount-filmstrip.png in Resources */,
+				08F424631F6F4B1F00652E1A /* osc1_wave-filmstrip.png in Resources */,
+				08F4242D1F6F4B1F00652E1A /* filter_cutoff-filmstrip.png in Resources */,
+				08F424311F6F4B1F00652E1A /* filter_mode_swi-filmstrip.png in Resources */,
+				08F424241F6F4B1F00652E1A /* env_filt_s-filmstrip@2x.png in Resources */,
+				08F424401F6F4B1F00652E1A /* lfo_sync-filmstrip@2x.png in Resources */,
+				08F424621F6F4B1F00652E1A /* osc1_oct-filmstrip@2x.png in Resources */,
+				08F4245C1F6F4B1F00652E1A /* modbus_on_shap-filmstrip@2x.png in Resources */,
+				082939D91FBCC1F600E522A6 /* browse_pressed.png in Resources */,
+				08F4243F1F6F4B1F00652E1A /* lfo_sync-filmstrip.png in Resources */,
+				08F424331F6F4B1F00652E1A /* filter_resonance-filmstrip.png in Resources */,
+				08F424221F6F4B1F00652E1A /* env_filt_r-filmstrip@2x.png in Resources */,
+				08F4240B1F6F4B1F00652E1A /* 12sync-filmstrip.png in Resources */,
+				08F424411F6F4B1F00652E1A /* mix_noise_swi-filmstrip.png in Resources */,
+				08F424351F6F4B1F00652E1A /* filter_spacing-filmstrip.png in Resources */,
+				082939DB1FBCC1F600E522A6 /* arrow_down_pressed.png in Resources */,
+				082939D11FBCC1F600E522A6 /* arrow_down_pressed@2x.png in Resources */,
+				08F4247A1F6F4B1F00652E1A /* volume-filmstrip@2x.png in Resources */,
+				082939D71FBCC1F600E522A6 /* arrow_down_normal@2x.png in Resources */,
+				08F4245F1F6F4B1F00652E1A /* noise-filmstrip.png in Resources */,
+				08F424381F6F4B1F00652E1A /* finetune-filmstrip@2x.png in Resources */,
+				08F424511F6F4B1F00652E1A /* modbus_mw_dest-filmstrip.png in Resources */,
+				08F424451F6F4B1F00652E1A /* mix_osc2_swi-filmstrip.png in Resources */,
+				08F424721F6F4B1F00652E1A /* panel@2x.png in Resources */,
+				08F424881F6F4BA100652E1A /* Knob.xib in Resources */,
+				08F424481F6F4B1F00652E1A /* mix_osc3_swi-filmstrip@2x.png in Resources */,
+				08F4240A1F6F4B1F00652E1A /* 3kbcont-filmstrip@2x.png in Resources */,
+				08F424591F6F4B1F00652E1A /* modbus_on_dest-filmstrip.png in Resources */,
+				08F424291F6F4B1F00652E1A /* env_vol_r-filmstrip.png in Resources */,
+				08F424741F6F4B1F00652E1A /* prog_os2_mode_swi-filmstrip@2x.png in Resources */,
+				08F4242E1F6F4B1F00652E1A /* filter_cutoff-filmstrip@2x.png in Resources */,
+				082939DF1FBCC1F600E522A6 /* save_pressed@2x.png in Resources */,
+				08F424081F6F4B1F00652E1A /* 3freq-filmstrip@2x.png in Resources */,
+				08F424281F6F4B1F00652E1A /* env_vol_d-filmstrip@2x.png in Resources */,
+				08F424211F6F4B1F00652E1A /* env_filt_r-filmstrip.png in Resources */,
+				08F424601F6F4B1F00652E1A /* noise-filmstrip@2x.png in Resources */,
+				08F4241F1F6F4B1F00652E1A /* env_filt_d-filmstrip.png in Resources */,
+				082939DD1FBCC1F600E522A6 /* arrow_up_pressed.png in Resources */,
+				08F424641F6F4B1F00652E1A /* osc1_wave-filmstrip@2x.png in Resources */,
+				08F4243D1F6F4B1F00652E1A /* lfo_rate-filmstrip.png in Resources */,
+				082939D41FBCC1F600E522A6 /* browse_normal.png in Resources */,
+				08F4246A1F6F4B1F00652E1A /* osc2_wave-filmstrip@2x.png in Resources */,
+				08F4246B1F6F4B1F00652E1A /* osc3_freq-filmstrip.png in Resources */,
+				08F424541F6F4B1F00652E1A /* modbus_mw_shap-filmstrip@2x.png in Resources */,
+				08F424391F6F4B1F00652E1A /* gliderate-filmstrip.png in Resources */,
+				08F4242C1F6F4B1F00652E1A /* env_vol_s-filmstrip@2x.png in Resources */,
+				08F424091F6F4B1F00652E1A /* 3kbcont-filmstrip.png in Resources */,
+				08F424501F6F4B1F00652E1A /* modbus_mw_amount-filmstrip@2x.png in Resources */,
+				08F424361F6F4B1F00652E1A /* filter_spacing-filmstrip@2x.png in Resources */,
+				08F424321F6F4B1F00652E1A /* filter_mode_swi-filmstrip@2x.png in Resources */,
+				082939D51FBCC1F600E522A6 /* browse_normal@2x.png in Resources */,
+				08F424441F6F4B1F00652E1A /* mix_osc1_swi-filmstrip@2x.png in Resources */,
+				08F424761F6F4B1F00652E1A /* prog_os3_mode_swi-filmstrip@2x.png in Resources */,
+				08F424561F6F4B1F00652E1A /* modbus_mw_sour-filmstrip@2x.png in Resources */,
+				082939E31FBCC23900E522A6 /* led_on.png in Resources */,
+				08F4246D1F6F4B1F00652E1A /* osc3_oct-filmstrip.png in Resources */,
+				08F4242F1F6F4B1F00652E1A /* filter_kba-filmstrip.png in Resources */,
+				08F424201F6F4B1F00652E1A /* env_filt_d-filmstrip@2x.png in Resources */,
+				08F4244B1F6F4B1F00652E1A /* mixer_osc2-filmstrip.png in Resources */,
+				08F424421F6F4B1F00652E1A /* mix_noise_swi-filmstrip@2x.png in Resources */,
+				08F4245D1F6F4B1F00652E1A /* modbus_on_sour-filmstrip.png in Resources */,
+				08F424711F6F4B1F00652E1A /* panel.png in Resources */,
+				082939DE1FBCC1F600E522A6 /* browse_pressed@2x.png in Resources */,
+				08F4247E1F6F4B1F00652E1A /* wheel_pitch-filmstrip@2x.png in Resources */,
+				082939D31FBCC1F600E522A6 /* arrow_up_normal.png in Resources */,
+				08F4245E1F6F4B1F00652E1A /* modbus_on_sour-filmstrip@2x.png in Resources */,
+				08F424341F6F4B1F00652E1A /* filter_resonance-filmstrip@2x.png in Resources */,
+				082939DC1FBCC1F600E522A6 /* arrow_down_normal.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		08128D6F1F6F3C4A00E769A4 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "rm -rf \"$HOME/Library/Audio/Plug-Ins/VST/$PRODUCT_NAME.vst\"\ncp -r \"$BUILT_PRODUCTS_DIR/$PRODUCT_NAME.vst\" \"$HOME/Library/Audio/Plug-Ins/VST/$PRODUCT_NAME.vst\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		08128D511F6F3B3300E769A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				084D4F821F7470ED0019F4CE /* vstxsynth_programs.cpp in Sources */,
+				49B0BFB52CA8610600C675AF /* vstplugmain.cpp in Sources */,
+				49B0BFB62CA8610600C675AF /* audioeffectx.cpp in Sources */,
+				49B0BFB72CA8610600C675AF /* audioeffect.cpp in Sources */,
+				08F4238E1F6F4ADE00652E1A /* VSTViewController.swift in Sources */,
+				081B47871FBA406200893CA2 /* PresetList.swift in Sources */,
+				084B9E671F70418D0019F4CF /* circular.cpp in Sources */,
+				084B9E651F70418D0019F4CF /* envelope.cpp in Sources */,
+				08F4248A1F6F4BA100652E1A /* MainView.swift in Sources */,
+				084B9E631F70418D0019F4CF /* resample_simd.cpp in Sources */,
+				08DD705D1F6FB6F80026957C /* editor.mm in Sources */,
+				08F4248B1F6F4BA100652E1A /* Popup.swift in Sources */,
+				08128D601F6F3B8400E769A4 /* vstxsynth.cpp in Sources */,
+				084B9E661F70418D0019F4CF /* dsp.cpp in Sources */,
+				084B9E681F70418D0019F4CF /* circular_simd.cpp in Sources */,
+				084B9E621F70418D0019F4CF /* wavetables.cpp in Sources */,
+				08128D611F6F3B8400E769A4 /* vstxsynth_process.cpp in Sources */,
+				08F424871F6F4BA100652E1A /* Knob.swift in Sources */,
+				084B9E461F702F530019F4CF /* bridge.mm in Sources */,
+				084B9E641F70418D0019F4CF /* oscillators.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		08128D4F1F6F3B1D00E769A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.11;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 4.0;
+			};
+			name = Debug;
+		};
+		08128D501F6F3B1D00E769A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.11;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 4.0;
+			};
+			name = Release;
+		};
+		08128D5A1F6F3B3300E769A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				FRAMEWORK_SEARCH_PATHS = "../../VST2_SDK/**";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_INPUT_FILETYPE = sourcecode.cpp.objcpp;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_PKGINFO_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../dsp",
+				);
+				INFOPLIST_FILE = "VK-1 Viking Synthesizer/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.5;
+				MARKETING_VERSION = 1.0.7;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.blamsoft.VK-1-Viking-Synthesizer";
+				USER_HEADER_SEARCH_PATHS = "$(SRCROOT)/../dsp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "VK-1 Viking Synthesizer/VK-1 Viking Synthesizer-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Off;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = vst;
+			};
+			name = Debug;
+		};
+		08128D5B1F6F3B3300E769A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				FRAMEWORK_SEARCH_PATHS = "../../VST2_SDK/**";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_INPUT_FILETYPE = sourcecode.cpp.objcpp;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_PKGINFO_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../dsp",
+				);
+				INFOPLIST_FILE = "VK-1 Viking Synthesizer/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.5;
+				MARKETING_VERSION = 1.0.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				"OTHER_CODE_SIGN_FLAGS[sdk=*]" = "--timestamp";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.blamsoft.VK-1-Viking-Synthesizer";
+				USER_HEADER_SEARCH_PATHS = "$(SRCROOT)/../dsp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "VK-1 Viking Synthesizer/VK-1 Viking Synthesizer-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Off;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = vst;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		08128D4E1F6F3B1D00E769A4 /* Build configuration list for PBXProject "macOSVST2Instrument" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08128D4F1F6F3B1D00E769A4 /* Debug */,
+				08128D501F6F3B1D00E769A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08128D591F6F3B3300E769A4 /* Build configuration list for PBXNativeTarget "VK-1 Viking Synthesizer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08128D5A1F6F3B3300E769A4 /* Debug */,
+				08128D5B1F6F3B3300E769A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 08128D4B1F6F3B1D00E769A4 /* Project object */;
+}

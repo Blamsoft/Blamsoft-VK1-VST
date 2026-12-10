@@ -1,0 +1,14 @@
+# Steinberg VST 2.4 SDK: get it separately, never commit it
+/VST2_SDK/
+build/
+DerivedData/
+xcuserdata/
+.vs/
+Release/
+Debug/
+x64/
+*.vst
+*.dll
+*.o
+*.obj
+.DS_Store

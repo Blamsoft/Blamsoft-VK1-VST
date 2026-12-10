@@ -1,0 +1,88 @@
+//
+//  parameters.h
+//  windowsVST2Instrument
+//
+//  Created by Andrew John Best on 9/18/17.
+//
+//
+
+// %GENERATE%
+#define PITCH_RANGE 0
+#define PITCH_BEND 1
+#define MOD_WHEEL 2
+#define LFO_RATE_NORMAL 3
+#define LFO_RATE_SYNCED 4
+#define LFO_SYNC 5
+#define FINE_TUNE 6
+#define GLIDE_RATE 7
+#define MW_SOURCE 8
+#define MW_DESTINATION 9
+#define MW_SHAPING 10
+#define MW_AMOUNT 11
+#define ON_SOURCE 12
+#define ON_DESTINATION 13
+#define ON_SHAPING 14
+#define ON_AMOUNT 15
+#define OSC1_OCTAVE 16
+#define OSC1_WAVE 17
+#define ONE_TWO_SYNC 18
+#define OSC2_FREQ_NORMAL 19
+#define OSC2_FREQ_SENSITIVE 20
+#define OSC2_FREQ_SEMITONES 21
+#define OSC2_OCTAVE 22
+#define OSC2_WAVE 23
+#define OSC3_FREQ_NORMAL 24
+#define OSC3_FREQ_SENSITIVE 25
+#define OSC3_FREQ_SEMITONES 26
+#define OSC3_OCTAVE 27
+#define OSC3_WAVE 28
+#define THREE_ONE_FM 29
+#define THREE_KB_CONTROL 30
+#define THREE_FREQUENCY 31
+#define OSC1_MIX 32
+#define OSC1_ON 33
+#define OSC2_MIX 34
+#define OSC2_ON 35
+#define OSC3_MIX 36
+#define OSC3_ON 37
+#define NOISE_MIX 38
+#define NOISE_ON 39
+#define CUTOFF 40
+#define SPACING 41
+#define RESONANCE 42
+#define RESONANCE_COMPENSATION 43
+#define KB_CONT_AMOUNT 44
+#define MODE 45
+#define FILTER_ATTACK 46
+#define FILTER_DECAY 47
+#define FILTER_SUSTAIN 48
+#define FILTER_RELEASE 49
+#define FILTER_AMOUNT 50
+#define VOLUME_ATTACK 51
+#define VOLUME_DECAY 52
+#define VOLUME_SUSTAIN 53
+#define VOLUME_RELEASE 54
+#define MASTER_VOLUME 55
+#define MW_PGM_SOURCE 56
+#define MW_PGM_DEST 57
+#define MW_PGM_SHAPING 58
+#define ON_PGM_SOURCE 59
+#define ON_PGM_DEST 60
+#define ON_PGM_SHAPING 61
+#define LP_POLES 62
+#define HP_POLES 63
+#define FILTER_CIRCUIT 64
+#define NOISE_CIRCUIT 65
+#define GATE 66
+#define KB_MODE 67
+#define OSC2_FREQ_SENSITIVITY 68
+#define OSC3_FREQ_SENSITIVITY 69
+#define GLIDE_ON 70
+#define RELEASE_ON 71
+#define OSC1_STRETCH 72
+#define OSC2_STRETCH 73
+#define OSC3_STRETCH 74
+#define DRIFT_AMOUNT 75
+
+const int kNumParams = 76;
+// %END_GENERATE%

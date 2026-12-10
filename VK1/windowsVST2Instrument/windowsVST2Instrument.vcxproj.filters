@@ -1,0 +1,361 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\VST2_SDK\pluginterfaces\vst2.x\aeffect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\VST2_SDK\pluginterfaces\vst2.x\aeffectx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\VST2_SDK\pluginterfaces\vst2.x\vstfxstore.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\VST2_SDK\public.sdk\source\vst2.x\aeffeditor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffectx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\vstxsynth.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\vstxsynth_programs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\circular.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\circular_simd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\dsp.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\envelope.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\JukeboxTypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\oscillators.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\outputs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\oversample.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\oversample_simd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\properties.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\resample_simd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\simd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dsp\tanh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dsp\oscillator_table.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\wavetables.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\_kiss_fft_guts.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\kiss_fft.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\kiss_fftr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\editor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\knob.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\bitmap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\parameters.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\popup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VK-1 Viking Synthesizer\layout.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\VST2_SDK\public.sdk\source\vst2.x\vstplugmain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffectx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\vstxsynth.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\vstxsynth_process.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\vstxsynth_programs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\circular.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\circular_simd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\dsp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\envelope.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\oscillators.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\resample_simd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\wavetables.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\kiss_fft.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\kiss_fftr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\editor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\knob.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\bitmap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\popup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\load_repatch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VK-1 Viking Synthesizer\save_repatch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="windowsVST2Instrument.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="VK-1 Viking Synthesizer\Images\3freq-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\3kbcont-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\12sync-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\31fm-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_a-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_amo-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_d-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_r-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_s-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_a-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_d-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_r-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_s-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_cutoff-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_kba-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_mode_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_resonance-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_spacing-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\finetune-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\gliderate-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\LED_on_v2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\lfo_rate-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\lfo_sync-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_noise_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_osc1_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_osc2_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_osc3_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\mixer_osc1-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\mixer_osc2-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\mixer_osc3-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_amount-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_dest-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_shap-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_sour-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_amount-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_dest-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_shap-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_sour-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\noise-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc1_oct-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc1_wave-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc2_freq-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc2_oct-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc2_wave-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc3_freq-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc3_oct-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\osc3_wave-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\panel.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\prog_os2_mode_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\prog_os3_mode_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\prog_rel_swi-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\volume-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\wheel_mod-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\wheel_pitch-filmstrip.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\arrow_down_normal.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\arrow_up_normal.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="VK-1 Viking Synthesizer\Images\browse_normal.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

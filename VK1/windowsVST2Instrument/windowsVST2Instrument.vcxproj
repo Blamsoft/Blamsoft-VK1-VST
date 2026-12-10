@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>15.0</VCProjectVersion>
+    <ProjectGuid>{DB3BF19A-5F69-4BB9-9285-57C536816FD1}</ProjectGuid>
+    <RootNamespace>windowsVST2Instrument</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>NotSet</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>NotSet</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <TargetExt>.dll</TargetExt>
+    <IncludePath>C:\Work\Blamsoft\VST2_SDK\pluginterfaces\vst2.x;$(IncludePath)</IncludePath>
+    <SourcePath>C:\Work\Blamsoft\VST2_SDK\public.sdk\source\vst2.x;$(SourcePath)</SourcePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>C:\Work\Blamsoft\VST2_SDK\pluginterfaces\vst2.x;C:\Work\Blamsoft\VST2_SDK\public.sdk\source\vst2.x;$(IncludePath)</IncludePath>
+    <SourcePath>C:\Work\Blamsoft\VST2_SDK\public.sdk\source\vst2.x;$(SourcePath)</SourcePath>
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <TargetName>VK-1 Viking Synthesizer</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)$(Configuration)\</IntDir>
+    <TargetName>VK-1 Viking Synthesizer</TargetName>
+    <TargetExt>.dll</TargetExt>
+    <IncludePath>C:\Users\abest\Work\Blamsoft\VST2_SDK\pluginterfaces\vst2.x;C:\Users\abest\Work\Blamsoft\VST2_SDK\public.sdk\source\vst2.x;$(IncludePath)</IncludePath>
+    <SourcePath>C:\Users\abest\Work\Blamsoft\VST2_SDK\public.sdk\source\vst2.x;$(SourcePath)</SourcePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+    </ClCompile>
+    <Link>
+      <ModuleDefinitionFile>windowsVST2Instrument.def</ModuleDefinitionFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WINDOWS;_WINDOWS;WIN32;_USRDLL;_USE_MATH_DEFINES;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\dsp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <ModuleDefinitionFile>windowsVST2Instrument.def</ModuleDefinitionFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WINDOWS;_WINDOWS;WIN32;_USRDLL;_USE_MATH_DEFINES;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <TreatWChar_tAsBuiltInType>false</TreatWChar_tAsBuiltInType>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\dsp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ModuleDefinitionFile>windowsVST2Instrument.def</ModuleDefinitionFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\VST2_SDK\pluginterfaces\vst2.x\aeffect.h" />
+    <ClInclude Include="..\..\VST2_SDK\pluginterfaces\vst2.x\aeffectx.h" />
+    <ClInclude Include="..\..\VST2_SDK\pluginterfaces\vst2.x\vstfxstore.h" />
+    <ClInclude Include="..\..\VST2_SDK\public.sdk\source\vst2.x\aeffeditor.h" />
+    <ClInclude Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffect.h" />
+    <ClInclude Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffectx.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\bitmap.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\layout.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\parameters.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\circular.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\circular_simd.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\dsp.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\editor.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\envelope.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\JukeboxTypes.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\kiss_fft.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\kiss_fftr.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\knob.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\oscillators.h" />
+    <ClInclude Include="..\dsp\oscillator_table.h" />
+    <ClInclude Include="..\dsp\tanh.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\outputs.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\oversample.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\oversample_simd.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\popup.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\properties.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\resample_simd.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\simd.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\vstxsynth.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\vstxsynth_programs.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\wavetables.h" />
+    <ClInclude Include="VK-1 Viking Synthesizer\_kiss_fft_guts.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffect.cpp" />
+    <ClCompile Include="..\..\VST2_SDK\public.sdk\source\vst2.x\audioeffectx.cpp" />
+    <ClCompile Include="..\..\VST2_SDK\public.sdk\source\vst2.x\vstplugmain.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\bitmap.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\circular.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\circular_simd.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\dsp.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\editor.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\envelope.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\kiss_fft.c" />
+    <ClCompile Include="VK-1 Viking Synthesizer\kiss_fftr.c" />
+    <ClCompile Include="VK-1 Viking Synthesizer\knob.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\load_repatch.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\oscillators.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\popup.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\resample_simd.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\save_repatch.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\vstxsynth.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\vstxsynth_process.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\vstxsynth_programs.cpp" />
+    <ClCompile Include="VK-1 Viking Synthesizer\wavetables.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="windowsVST2Instrument.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="VK-1 Viking Synthesizer\Images\12sync-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\31fm-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\3freq-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\3kbcont-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\arrow_down_normal.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\arrow_up_normal.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\browse_normal.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_a-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_amo-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_d-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_r-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_filt_s-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_a-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_d-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_r-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\env_vol_s-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_cutoff-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_kba-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_mode_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_resonance-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\filter_spacing-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\finetune-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\gliderate-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\LED_on_v2.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\lfo_rate-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\lfo_sync-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\mixer_osc1-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\mixer_osc2-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\mixer_osc3-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_noise_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_osc1_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_osc2_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\mix_osc3_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_amount-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_dest-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_shap-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_mw_sour-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_amount-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_dest-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_shap-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\modbus_on_sour-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\noise-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc1_oct-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc1_wave-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc2_freq-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc2_oct-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc2_wave-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc3_freq-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc3_oct-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\osc3_wave-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\panel.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\prog_os2_mode_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\prog_os3_mode_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\prog_rel_swi-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\volume-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\wheel_mod-filmstrip.png" />
+    <Image Include="VK-1 Viking Synthesizer\Images\wheel_pitch-filmstrip.png" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,27 @@
+# Files VK-1 hosts must compile from VK1/dsp (relative to this directory).
+# Headers are included by these units; do not copy the tree.
+
+circular.cpp
+circular_simd.cpp
+dsp.cpp
+envelope.cpp
+oscillators.cpp
+resample_simd.cpp
+wavetables.cpp
+
+# Header-only (must be on the include path; oscillator_table.h and tanh.h are large tables)
+# JukeboxTypes.h
+# circular.h
+# circular_simd.h
+# dsp.h
+# envelope.h
+# oscillators.h
+# oscillator_table.h
+# outputs.h
+# oversample.h
+# oversample_simd.h
+# properties.h
+# resample_simd.h
+# simd.h
+# tanh.h
+# wavetables.h
